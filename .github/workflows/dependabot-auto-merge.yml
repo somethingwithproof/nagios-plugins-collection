@@ -1,37 +1,26 @@
 # SPDX-FileCopyrightText: 2025 Thomas Vincent <thomasvincent@gmail.com>
 # SPDX-License-Identifier: Apache-2.0
 
+# Merges passing Dependabot patch and minor updates; the logic lives in the
+# shared workflow.
+---
 name: Dependabot auto-merge
 
-on:
-  pull_request:
-    types: [opened, reopened, synchronize, ready_for_review]
+"on":
+  schedule:
+    - cron: "17,47 * * * *"
+  workflow_dispatch:
 
 permissions: {}
 
-jobs:
-  auto-merge:
-    # The PR author, not the triggering actor, must be Dependabot: a re-run
-    # or push by someone else changes github.actor.
-    if: >-
-      github.event.pull_request.user.login == 'dependabot[bot]' &&
-      github.event.pull_request.head.repo.full_name == github.repository
-    runs-on: ubuntu-latest
-    timeout-minutes: 5
-    permissions:
-      contents: write  # merge the pull request
-      pull-requests: write  # enable auto-merge
-    steps:
-      - name: Fetch Dependabot metadata
-        id: metadata
-        uses: dependabot/fetch-metadata@25dd0e34f4fe68f24cc83900b1fe3fe149efef98 # v3
-        with:
-          github-token: ${{ github.token }}
+concurrency:
+  group: dependabot-auto-merge
+  cancel-in-progress: false
 
-      # Auto-merge waits for the branch rules' required checks.
-      - name: Queue patch updates for auto-merge
-        if: steps.metadata.outputs.update-type == 'version-update:semver-patch'
-        env:
-          GH_TOKEN: ${{ github.token }}
-          PR_URL: ${{ github.event.pull_request.html_url }}
-        run: gh pr merge --auto --squash "$PR_URL"
+jobs:
+  merge:
+    permissions:
+      contents: write  # merge and delete Dependabot branches
+      pull-requests: write  # read and merge pull requests
+      checks: read  # confirm every check passed
+    uses: somethingwithproof/.github/.github/workflows/dependabot-auto-merge.yml@110dcf903fe4824a8844bc9c320ae3f99805f8f7  # v1.1.0
