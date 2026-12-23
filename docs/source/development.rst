@@ -57,7 +57,7 @@ in ``SPECS``. ``tests/unit/test_properties.py`` checks the range parser and the
 perfdata formatter with Hypothesis against the guidelines; set
 ``HYPOTHESIS_PROFILE=thorough`` to run 5000 examples per property locally.
 
-Build documentation with
+The Sphinx tools install only on Python 3.13 and later. Build documentation with
 ``uv run sphinx-build -W -b html docs/source docs/build/html`` and check docstrings
 with ``uv run docstr-coverage src --fail-under=95``. The Sphinx pages include all installed
 plugin APIs; ``sphinx-build -W`` treats documentation warnings as failures.
