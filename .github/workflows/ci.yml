@@ -235,6 +235,8 @@ jobs:
 
   docs:
     name: Build documentation
+    env:
+      UV_PYTHON: '3.13'
     runs-on: ubuntu-latest
     timeout-minutes: 15  # Prevent hung jobs
     steps:
@@ -245,7 +247,7 @@ jobs:
       - name: Set up Python
         uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0
         with:
-          python-version: '3.12'
+          python-version: '3.13'
 
       - name: Set up uv
         uses: astral-sh/setup-uv@36300bab3f61b84e19f32b6bd26b7897f3c7e951 # v10.4.2
@@ -427,6 +429,8 @@ jobs:
 
   security:
     name: Security scan
+    env:
+      UV_PYTHON: '3.13'
     runs-on: ubuntu-latest
     timeout-minutes: 20
     steps:
@@ -437,7 +441,7 @@ jobs:
       - name: Set up Python
         uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0
         with:
-          python-version: '3.12'
+          python-version: '3.13'
 
       - name: Set up uv
         uses: astral-sh/setup-uv@36300bab3f61b84e19f32b6bd26b7897f3c7e951 # v10.4.2
@@ -455,7 +459,7 @@ jobs:
         run: uv run --no-sync pip-audit --local
 
       - name: Secret scan (gitleaks)
-        uses: jdx/mise-action@ea69a564b0fc6275e517b0f8e00bb1c5cb3cbedd # v5.6.1
+        uses: jdx/mise-action@409a78585f16b1cb5a75497118d8054c35839b01 # v5.6.2
         with:
           version: 2026.10.1
           install: false
@@ -653,7 +657,7 @@ jobs:
       - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
         with:
           python-version: '3.12'
-      - uses: jdx/mise-action@ea69a564b0fc6275e517b0f8e00bb1c5cb3cbedd # v5.6.1
+      - uses: jdx/mise-action@409a78585f16b1cb5a75497118d8054c35839b01 # v5.6.2
         with:
           version: 2026.10.1
           install: false

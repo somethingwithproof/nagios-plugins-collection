@@ -96,11 +96,12 @@ type = [
     "mypy>=2.4.1",
     "pydantic>=2.14.2",
 ]
+# Sphinx releases for Python 3.12 and older cap docutils below the patched 0.23.1.
 docs = [
     "docstr-coverage>=2.2.0",
-    "myst-parser>=2.0.0",
-    "sphinx>=7.2.0",
-    "sphinx-rtd-theme>=3.1.0",
+    "myst-parser>=2.0.0; python_version >= '3.13'",
+    "sphinx>=7.2.0; python_version >= '3.13'",
+    "sphinx-rtd-theme>=3.1.0; python_version >= '3.13'",
 ]
 security = [
     "bandit>=1.9.4",
