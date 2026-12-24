@@ -11,6 +11,13 @@ titles of the pull requests merged since the previous release; see
 minor or patch. Upgrade steps for breaking changes are in
 [MIGRATION.md](MIGRATION.md).
 
+## [3.1.1](https://github.com/somethingwithproof/nagios-plugins-collection/compare/v3.1.0...v3.1.1) (2026-12-24)
+
+
+### Build and Packaging
+
+* **deps:** remove vulnerable docutils from the lock ([#377](https://github.com/somethingwithproof/nagios-plugins-collection/issues/377)) ([9bcbee5](https://github.com/somethingwithproof/nagios-plugins-collection/commit/9bcbee5567f7bd67861d8217691ac5510dc796fa))
+
 ## [3.1.0](https://github.com/somethingwithproof/nagios-plugins-collection/compare/v3.0.0...v3.1.0) (2026-11-26)
 
 
