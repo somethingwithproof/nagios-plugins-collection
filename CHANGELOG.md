@@ -11,6 +11,13 @@ titles of the pull requests merged since the previous release; see
 minor or patch. Upgrade steps for breaking changes are in
 [MIGRATION.md](MIGRATION.md).
 
+## [3.1.2](https://github.com/somethingwithproof/nagios-plugins-collection/compare/v3.1.1...v3.1.2) (2026-12-26)
+
+
+### Documentation
+
+* correct the locale count in the translated READMEs ([#396](https://github.com/somethingwithproof/nagios-plugins-collection/issues/396)) ([2e6d085](https://github.com/somethingwithproof/nagios-plugins-collection/commit/2e6d085a1afdfd632a36d24a0ae474eced7a0e58))
+
 ## [3.1.1](https://github.com/somethingwithproof/nagios-plugins-collection/compare/v3.1.0...v3.1.1) (2026-12-24)
 
 
