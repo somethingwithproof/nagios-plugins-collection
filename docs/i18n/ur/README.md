@@ -72,7 +72,7 @@ Kubernetes یا Nomad پر چیکس چلانے کے لیے [charts/nagios-plugin
 
 ## لوکلائزیشن
 
-مشترکہ CLI مدد اور تشخیصی پیغامات بنڈل شدہ stdlib سے لوڈ ہونے والے کیٹلاگز کا استعمال کرتے ہوئے 45 لوکیلز (`en`, `de`, `es`, `fr`, `it`, `pt-BR`, `nl`, `ru`, `uk`, `ja`, `ko`, `zh-CN`, `zh-TW`, `ar`, `hi`, `pl`, `tr`, `sv`, `vi`, `id`, `af-ZA`, `am-ET`, `ar-EG`, `ar-MA`, `fr-MA`, `fr-SN`, `ha-NG`, `ig-NG`, `mg-MG`, `rw-RW`, `so-SO`, `sw-KE`, `xh-ZA`, `yo-NG`, `zu-ZA`, `bn`, `fa`, `he`, `mr`, `ta`, `te`, `th`, `ur`, `ms`, `fil`) کی معاونت کرتے ہیں۔ لوکیل کی شناخت پہلے `--lang`، پھر `LC_ALL`، `LC_MESSAGES`، اور `LANG` کو چیک کرتی ہے، اور آخر میں `en` پر واپس آتی ہے۔ Nagios اسٹیٹس کے سابقے (`OK`, `WARNING`, `CRITICAL`, `UNKNOWN`)، کارکردگی کا ڈیٹا، اور JSON کیز تمام لوکیلز میں غیر متبدل رہتی ہیں۔
+مشترکہ CLI مدد اور تشخیصی پیغامات بنڈل شدہ stdlib سے لوڈ ہونے والے کیٹلاگز کا استعمال کرتے ہوئے 48 لوکیلز (`en`, `de`, `es`, `fr`, `it`, `pt-BR`, `nl`, `ru`, `uk`, `ja`, `ko`, `zh-CN`, `zh-TW`, `ar`, `hi`, `pl`, `tr`, `sv`, `vi`, `id`, `af-ZA`, `am-ET`, `ar-EG`, `ar-MA`, `fr-MA`, `fr-SN`, `ha-NG`, `ig-NG`, `mg-MG`, `rw-RW`, `so-SO`, `sw-KE`, `xh-ZA`, `yo-NG`, `zu-ZA`, `bn`, `fa`, `he`, `mr`, `ta`, `te`, `th`, `ur`, `ms`, `fil`, `bs`, `hr`, `sr`) کی معاونت کرتے ہیں۔ لوکیل کی شناخت پہلے `--lang`، پھر `LC_ALL`، `LC_MESSAGES`، اور `LANG` کو چیک کرتی ہے، اور آخر میں `en` پر واپس آتی ہے۔ Nagios اسٹیٹس کے سابقے (`OK`, `WARNING`, `CRITICAL`, `UNKNOWN`)، کارکردگی کا ڈیٹا، اور JSON کیز تمام لوکیلز میں غیر متبدل رہتی ہیں۔
 
 ## ترقی
 

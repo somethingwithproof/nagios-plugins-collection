@@ -72,7 +72,7 @@ Consultez [MIGRATION.md](../../../MIGRATION.md) pour les notes de migration hist
 
 ## Localisation
 
-L'aide de la CLI et les messages de diagnostic partagés prennent en charge 45 locales (`en`, `de`, `es`, `fr`, `it`, `pt-BR`, `nl`, `ru`, `uk`, `ja`, `ko`, `zh-CN`, `zh-TW`, `ar`, `hi`, `pl`, `tr`, `sv`, `vi`, `id`, `af-ZA`, `am-ET`, `ar-EG`, `ar-MA`, `fr-MA`, `fr-SN`, `ha-NG`, `ig-NG`, `mg-MG`, `rw-RW`, `so-SO`, `sw-KE`, `xh-ZA`, `yo-NG`, `zu-ZA`, `bn`, `fa`, `he`, `mr`, `ta`, `te`, `th`, `ur`, `ms`, `fil`) à l'aide de catalogues embarqués chargés par la bibliothèque standard. La résolution vérifie `--lang`, puis `LC_ALL`, `LC_MESSAGES` et `LANG`, avec un repli sur `en`. Les préfixes de statut Nagios (`OK`, `WARNING`, `CRITICAL`, `UNKNOWN`), les données de performance et les clés JSON restent inchangés dans toutes les locales.
+L'aide de la CLI et les messages de diagnostic partagés prennent en charge 48 locales (`en`, `de`, `es`, `fr`, `it`, `pt-BR`, `nl`, `ru`, `uk`, `ja`, `ko`, `zh-CN`, `zh-TW`, `ar`, `hi`, `pl`, `tr`, `sv`, `vi`, `id`, `af-ZA`, `am-ET`, `ar-EG`, `ar-MA`, `fr-MA`, `fr-SN`, `ha-NG`, `ig-NG`, `mg-MG`, `rw-RW`, `so-SO`, `sw-KE`, `xh-ZA`, `yo-NG`, `zu-ZA`, `bn`, `fa`, `he`, `mr`, `ta`, `te`, `th`, `ur`, `ms`, `fil`, `bs`, `hr`, `sr`) à l'aide de catalogues embarqués chargés par la bibliothèque standard. La résolution vérifie `--lang`, puis `LC_ALL`, `LC_MESSAGES` et `LANG`, avec un repli sur `en`. Les préfixes de statut Nagios (`OK`, `WARNING`, `CRITICAL`, `UNKNOWN`), les données de performance et les clés JSON restent inchangés dans toutes les locales.
 
 ## Développement
 

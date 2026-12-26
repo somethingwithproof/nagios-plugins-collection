@@ -72,7 +72,7 @@ uv run check_tls_expiry --help
 
 ## 在地化
 
-共用的 CLI 說明與診斷訊息透過內建由標準程式庫載入的語系目錄，支援 45 種語系（`en`、`de`、`es`、`fr`、`it`、`pt-BR`、`nl`、`ru`、`uk`、`ja`、`ko`、`zh-CN`、`zh-TW`、`ar`、`hi`、`pl`、`tr`、`sv`、`vi`、`id`、`af-ZA`、`am-ET`、`ar-EG`、`ar-MA`、`fr-MA`、`fr-SN`、`ha-NG`、`ig-NG`、`mg-MG`、`rw-RW`、`so-SO`、`sw-KE`、`xh-ZA`、`yo-NG`、`zu-ZA`、`bn`、`fa`、`he`、`mr`、`ta`、`te`、`th`、`ur`、`ms`、`fil`）。解析順序為檢查 `--lang`，接著是 `LC_ALL`、`LC_MESSAGES` 與 `LANG`，最後備援至 `en`。Nagios 狀態前綴（`OK`、`WARNING`、`CRITICAL`、`UNKNOWN`）、效能資料與 JSON 鍵值在所有語系中皆保持不變。
+共用的 CLI 說明與診斷訊息透過內建由標準程式庫載入的語系目錄，支援 48 種語系（`en`、`de`、`es`、`fr`、`it`、`pt-BR`、`nl`、`ru`、`uk`、`ja`、`ko`、`zh-CN`、`zh-TW`、`ar`、`hi`、`pl`、`tr`、`sv`、`vi`、`id`、`af-ZA`、`am-ET`、`ar-EG`、`ar-MA`、`fr-MA`、`fr-SN`、`ha-NG`、`ig-NG`、`mg-MG`、`rw-RW`、`so-SO`、`sw-KE`、`xh-ZA`、`yo-NG`、`zu-ZA`、`bn`、`fa`、`he`、`mr`、`ta`、`te`、`th`、`ur`、`ms`、`fil`、`bs`、`hr`、`sr`）。解析順序為檢查 `--lang`，接著是 `LC_ALL`、`LC_MESSAGES` 與 `LANG`，最後備援至 `en`。Nagios 狀態前綴（`OK`、`WARNING`、`CRITICAL`、`UNKNOWN`）、效能資料與 JSON 鍵值在所有語系中皆保持不變。
 
 ## 開發
 

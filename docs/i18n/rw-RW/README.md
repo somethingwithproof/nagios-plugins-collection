@@ -72,7 +72,7 @@ Koresha [MIGRATION.md](../../../MIGRATION.md) ku nyandiko z'amateka yo kwimuka, 
 
 ## Gushyira mu ndimi
 
-Ubufasha buhuriweho ku murongo w'amabwiriza n'ubutumwa bw'isuzuma bishyigikira indimi 45 (`en`, `de`, `es`, `fr`, `it`, `pt-BR`, `nl`, `ru`, `uk`, `ja`, `ko`, `zh-CN`, `zh-TW`, `ar`, `hi`, `pl`, `tr`, `sv`, `vi`, `id`, `af-ZA`, `am-ET`, `ar-EG`, `ar-MA`, `fr-MA`, `fr-SN`, `ha-NG`, `ig-NG`, `mg-MG`, `rw-RW`, `so-SO`, `sw-KE`, `xh-ZA`, `yo-NG`, `zu-ZA`, `bn`, `fa`, `he`, `mr`, `ta`, `te`, `th`, `ur`, `ms`, `fil`) hakoreshejwe urutonde rw'indimi rwashyizwemo rutwarwa na stdlib. Ihitamo ry'ururimi risuzuma `--lang`, hagakurikiraho `LC_ALL`, `LC_MESSAGES`, na `LANG`, hanyuma rigasubira kuri `en`. Ibirango bibanza by'imiterere ya Nagios (`OK`, `WARNING`, `CRITICAL`, `UNKNOWN`), amakuru y'imikorere, n'imfunguzo za JSON biguma uko biri mu ndimi zose.
+Ubufasha buhuriweho ku murongo w'amabwiriza n'ubutumwa bw'isuzuma bishyigikira indimi 48 (`en`, `de`, `es`, `fr`, `it`, `pt-BR`, `nl`, `ru`, `uk`, `ja`, `ko`, `zh-CN`, `zh-TW`, `ar`, `hi`, `pl`, `tr`, `sv`, `vi`, `id`, `af-ZA`, `am-ET`, `ar-EG`, `ar-MA`, `fr-MA`, `fr-SN`, `ha-NG`, `ig-NG`, `mg-MG`, `rw-RW`, `so-SO`, `sw-KE`, `xh-ZA`, `yo-NG`, `zu-ZA`, `bn`, `fa`, `he`, `mr`, `ta`, `te`, `th`, `ur`, `ms`, `fil`, `bs`, `hr`, `sr`) hakoreshejwe urutonde rw'indimi rwashyizwemo rutwarwa na stdlib. Ihitamo ry'ururimi risuzuma `--lang`, hagakurikiraho `LC_ALL`, `LC_MESSAGES`, na `LANG`, hanyuma rigasubira kuri `en`. Ibirango bibanza by'imiterere ya Nagios (`OK`, `WARNING`, `CRITICAL`, `UNKNOWN`), amakuru y'imikorere, n'imfunguzo za JSON biguma uko biri mu ndimi zose.
 
 ## Iterambere
 

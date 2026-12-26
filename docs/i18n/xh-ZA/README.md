@@ -72,7 +72,7 @@ Sebenzisa [MIGRATION.md](../../../MIGRATION.md) ukuze ufumane amanqaku emfuduko 
 
 ## Uguqulelo lweelwimi
 
-Uncedo lwe-CLI olwabiweyo kunye nemiyalezo yokuxilonga zixhasa iilwimi ezingama-45 (`en`, `de`, `es`, `fr`, `it`, `pt-BR`, `nl`, `ru`, `uk`, `ja`, `ko`, `zh-CN`, `zh-TW`, `ar`, `hi`, `pl`, `tr`, `sv`, `vi`, `id`, `af-ZA`, `am-ET`, `ar-EG`, `ar-MA`, `fr-MA`, `fr-SN`, `ha-NG`, `ig-NG`, `mg-MG`, `rw-RW`, `so-SO`, `sw-KE`, `xh-ZA`, `yo-NG`, `zu-ZA`, `bn`, `fa`, `he`, `mr`, `ta`, `te`, `th`, `ur`, `ms`, `fil`) zisebenzisa iikhathalogu ezihlanganiswe ngaphakathi ezilayishwa nge-stdlib. Ukukhethwa kolwimi kuhlola `--lang`, kulandele `LC_ALL`, `LC_MESSAGES`, kunye ne-`LANG`, kubuyele kwi-`en`. Izimaphambili zemeko ze-Nagios (`OK`, `WARNING`, `CRITICAL`, `UNKNOWN`), idatha yokusebenza, kunye nezitshixo ze-JSON azitshintshi kuzo zonke iilwimi.
+Uncedo lwe-CLI olwabiweyo kunye nemiyalezo yokuxilonga zixhasa iilwimi ezingama-48 (`en`, `de`, `es`, `fr`, `it`, `pt-BR`, `nl`, `ru`, `uk`, `ja`, `ko`, `zh-CN`, `zh-TW`, `ar`, `hi`, `pl`, `tr`, `sv`, `vi`, `id`, `af-ZA`, `am-ET`, `ar-EG`, `ar-MA`, `fr-MA`, `fr-SN`, `ha-NG`, `ig-NG`, `mg-MG`, `rw-RW`, `so-SO`, `sw-KE`, `xh-ZA`, `yo-NG`, `zu-ZA`, `bn`, `fa`, `he`, `mr`, `ta`, `te`, `th`, `ur`, `ms`, `fil`, `bs`, `hr`, `sr`) zisebenzisa iikhathalogu ezihlanganiswe ngaphakathi ezilayishwa nge-stdlib. Ukukhethwa kolwimi kuhlola `--lang`, kulandele `LC_ALL`, `LC_MESSAGES`, kunye ne-`LANG`, kubuyele kwi-`en`. Izimaphambili zemeko ze-Nagios (`OK`, `WARNING`, `CRITICAL`, `UNKNOWN`), idatha yokusebenza, kunye nezitshixo ze-JSON azitshintshi kuzo zonke iilwimi.
 
 ## Uphuhliso
 

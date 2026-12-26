@@ -72,7 +72,7 @@ Kubernetes या Nomad पर जांच चलाने के लिए, [c
 
 ## स्थानीयकरण
 
-साझा CLI सहायता और डायग्नोस्टिक संदेश बंडल किए गए stdlib-लोडेड कैटलॉग का उपयोग करके 45 लोकेल (`en`, `de`, `es`, `fr`, `it`, `pt-BR`, `nl`, `ru`, `uk`, `ja`, `ko`, `zh-CN`, `zh-TW`, `ar`, `hi`, `pl`, `tr`, `sv`, `vi`, `id`, `af-ZA`, `am-ET`, `ar-EG`, `ar-MA`, `fr-MA`, `fr-SN`, `ha-NG`, `ig-NG`, `mg-MG`, `rw-RW`, `so-SO`, `sw-KE`, `xh-ZA`, `yo-NG`, `zu-ZA`, `bn`, `fa`, `he`, `mr`, `ta`, `te`, `th`, `ur`, `ms`, `fil`) का समर्थन करते हैं। रिज़ॉल्यूशन `--lang`, फिर `LC_ALL`, `LC_MESSAGES`, और `LANG` की जांच करता है, और कुछ न मिलने पर `en` पर वापस आ जाता है। Nagios स्थिति उपसर्ग (`OK`, `WARNING`, `CRITICAL`, `UNKNOWN`), प्रदर्शन डेटा और JSON कुंजियाँ सभी लोकेल में अपरिवर्तित रहती हैं।
+साझा CLI सहायता और डायग्नोस्टिक संदेश बंडल किए गए stdlib-लोडेड कैटलॉग का उपयोग करके 48 लोकेल (`en`, `de`, `es`, `fr`, `it`, `pt-BR`, `nl`, `ru`, `uk`, `ja`, `ko`, `zh-CN`, `zh-TW`, `ar`, `hi`, `pl`, `tr`, `sv`, `vi`, `id`, `af-ZA`, `am-ET`, `ar-EG`, `ar-MA`, `fr-MA`, `fr-SN`, `ha-NG`, `ig-NG`, `mg-MG`, `rw-RW`, `so-SO`, `sw-KE`, `xh-ZA`, `yo-NG`, `zu-ZA`, `bn`, `fa`, `he`, `mr`, `ta`, `te`, `th`, `ur`, `ms`, `fil`, `bs`, `hr`, `sr`) का समर्थन करते हैं। रिज़ॉल्यूशन `--lang`, फिर `LC_ALL`, `LC_MESSAGES`, और `LANG` की जांच करता है, और कुछ न मिलने पर `en` पर वापस आ जाता है। Nagios स्थिति उपसर्ग (`OK`, `WARNING`, `CRITICAL`, `UNKNOWN`), प्रदर्शन डेटा और JSON कुंजियाँ सभी लोकेल में अपरिवर्तित रहती हैं।
 
 ## विकास
 

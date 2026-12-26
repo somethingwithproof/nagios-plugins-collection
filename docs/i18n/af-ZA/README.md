@@ -72,7 +72,7 @@ Gebruik [MIGRATION.md](../../../MIGRATION.md) vir historiese migrasie-aantekenin
 
 ## Lokalisering
 
-Gedeelde CLI-hulp en diagnostiese boodskappe ondersteun 45 lokale (`en`, `de`, `es`, `fr`, `it`, `pt-BR`, `nl`, `ru`, `uk`, `ja`, `ko`, `zh-CN`, `zh-TW`, `ar`, `hi`, `pl`, `tr`, `sv`, `vi`, `id`, `af-ZA`, `am-ET`, `ar-EG`, `ar-MA`, `fr-MA`, `fr-SN`, `ha-NG`, `ig-NG`, `mg-MG`, `rw-RW`, `so-SO`, `sw-KE`, `xh-ZA`, `yo-NG`, `zu-ZA`, `bn`, `fa`, `he`, `mr`, `ta`, `te`, `th`, `ur`, `ms`, `fil`) deur gebundelde katalogusse te gebruik wat met stdlib gelaai word. Oplossing kontroleer `--lang`, dan `LC_ALL`, `LC_MESSAGES`, en `LANG`, en val terug na `en`. Nagios-statusvoorvoegsels (`OK`, `WARNING`, `CRITICAL`, `UNKNOWN`), werkverrigtingsdata en JSON-sleutels bly onveranderd oor alle lokale heen.
+Gedeelde CLI-hulp en diagnostiese boodskappe ondersteun 48 lokale (`en`, `de`, `es`, `fr`, `it`, `pt-BR`, `nl`, `ru`, `uk`, `ja`, `ko`, `zh-CN`, `zh-TW`, `ar`, `hi`, `pl`, `tr`, `sv`, `vi`, `id`, `af-ZA`, `am-ET`, `ar-EG`, `ar-MA`, `fr-MA`, `fr-SN`, `ha-NG`, `ig-NG`, `mg-MG`, `rw-RW`, `so-SO`, `sw-KE`, `xh-ZA`, `yo-NG`, `zu-ZA`, `bn`, `fa`, `he`, `mr`, `ta`, `te`, `th`, `ur`, `ms`, `fil`, `bs`, `hr`, `sr`) deur gebundelde katalogusse te gebruik wat met stdlib gelaai word. Oplossing kontroleer `--lang`, dan `LC_ALL`, `LC_MESSAGES`, en `LANG`, en val terug na `en`. Nagios-statusvoorvoegsels (`OK`, `WARNING`, `CRITICAL`, `UNKNOWN`), werkverrigtingsdata en JSON-sleutels bly onveranderd oor alle lokale heen.
 
 ## Ontwikkeling
 

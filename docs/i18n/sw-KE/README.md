@@ -72,7 +72,7 @@ Tumia [MIGRATION.md](../../../MIGRATION.md) kwa maelezo ya kihistoria ya uhamish
 
 ## Ujanibishaji
 
-Usaidizi wa pamoja wa CLI na ujumbe wa uchunguzi unasaidia lugha 45 (`en`, `de`, `es`, `fr`, `it`, `pt-BR`, `nl`, `ru`, `uk`, `ja`, `ko`, `zh-CN`, `zh-TW`, `ar`, `hi`, `pl`, `tr`, `sv`, `vi`, `id`, `af-ZA`, `am-ET`, `ar-EG`, `ar-MA`, `fr-MA`, `fr-SN`, `ha-NG`, `ig-NG`, `mg-MG`, `rw-RW`, `so-SO`, `sw-KE`, `xh-ZA`, `yo-NG`, `zu-ZA`, `bn`, `fa`, `he`, `mr`, `ta`, `te`, `th`, `ur`, `ms`, `fil`) kwa kutumia katalogi zilizopakiwa kutoka stdlib. Utatuzi hukagua `--lang`, kisha `LC_ALL`, `LC_MESSAGES`, na `LANG`, na kurudi kwenye `en`. Viambishi awali vya hali ya Nagios (`OK`, `WARNING`, `CRITICAL`, `UNKNOWN`), data ya utendakazi, na funguo za JSON hubaki bila kubadilika katika lugha zote.
+Usaidizi wa pamoja wa CLI na ujumbe wa uchunguzi unasaidia lugha 48 (`en`, `de`, `es`, `fr`, `it`, `pt-BR`, `nl`, `ru`, `uk`, `ja`, `ko`, `zh-CN`, `zh-TW`, `ar`, `hi`, `pl`, `tr`, `sv`, `vi`, `id`, `af-ZA`, `am-ET`, `ar-EG`, `ar-MA`, `fr-MA`, `fr-SN`, `ha-NG`, `ig-NG`, `mg-MG`, `rw-RW`, `so-SO`, `sw-KE`, `xh-ZA`, `yo-NG`, `zu-ZA`, `bn`, `fa`, `he`, `mr`, `ta`, `te`, `th`, `ur`, `ms`, `fil`, `bs`, `hr`, `sr`) kwa kutumia katalogi zilizopakiwa kutoka stdlib. Utatuzi hukagua `--lang`, kisha `LC_ALL`, `LC_MESSAGES`, na `LANG`, na kurudi kwenye `en`. Viambishi awali vya hali ya Nagios (`OK`, `WARNING`, `CRITICAL`, `UNKNOWN`), data ya utendakazi, na funguo za JSON hubaki bila kubadilika katika lugha zote.
 
 ## Uendelezaji
 

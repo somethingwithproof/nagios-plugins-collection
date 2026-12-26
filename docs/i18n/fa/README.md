@@ -72,7 +72,7 @@ uv run check_tls_expiry --help
 
 ## بومی‌سازی
 
-راهنمای خط فرمان مشترک و پیام‌های تشخیصی از ۴۵ زبان و منطقه (`en`, `de`, `es`, `fr`, `it`, `pt-BR`, `nl`, `ru`, `uk`, `ja`, `ko`, `zh-CN`, `zh-TW`, `ar`, `hi`, `pl`, `tr`, `sv`, `vi`, `id`, `af-ZA`, `am-ET`, `ar-EG`, `ar-MA`, `fr-MA`, `fr-SN`, `ha-NG`, `ig-NG`, `mg-MG`, `rw-RW`, `so-SO`, `sw-KE`, `xh-ZA`, `yo-NG`, `zu-ZA`, `bn`, `fa`, `he`, `mr`, `ta`, `te`, `th`, `ur`, `ms`, `fil`) با استفاده از کاتالوگ‌های داخلی بارگذاری‌شده توسط stdlib پشتیبانی می‌کنند. تشخیص زبان ابتدا `--lang` و سپس `LC_ALL`، `LC_MESSAGES` و `LANG` را بررسی می‌کند و در نهایت به `en` بازمی‌گردد. پیشوندهای وضعیت Nagios (`OK`، `WARNING`، `CRITICAL`، `UNKNOWN`)، داده‌های عملکرد و کلیدهای JSON در همه زبان‌ها بدون تغییر باقی می‌مانند.
+راهنمای خط فرمان مشترک و پیام‌های تشخیصی از ۴۸ زبان و منطقه (`en`, `de`, `es`, `fr`, `it`, `pt-BR`, `nl`, `ru`, `uk`, `ja`, `ko`, `zh-CN`, `zh-TW`, `ar`, `hi`, `pl`, `tr`, `sv`, `vi`, `id`, `af-ZA`, `am-ET`, `ar-EG`, `ar-MA`, `fr-MA`, `fr-SN`, `ha-NG`, `ig-NG`, `mg-MG`, `rw-RW`, `so-SO`, `sw-KE`, `xh-ZA`, `yo-NG`, `zu-ZA`, `bn`, `fa`, `he`, `mr`, `ta`, `te`, `th`, `ur`, `ms`, `fil`, `bs`, `hr`, `sr`) با استفاده از کاتالوگ‌های داخلی بارگذاری‌شده توسط stdlib پشتیبانی می‌کنند. تشخیص زبان ابتدا `--lang` و سپس `LC_ALL`، `LC_MESSAGES` و `LANG` را بررسی می‌کند و در نهایت به `en` بازمی‌گردد. پیشوندهای وضعیت Nagios (`OK`، `WARNING`، `CRITICAL`، `UNKNOWN`)، داده‌های عملکرد و کلیدهای JSON در همه زبان‌ها بدون تغییر باقی می‌مانند.
 
 ## توسعه
 

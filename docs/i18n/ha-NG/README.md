@@ -72,7 +72,7 @@ Yi amfani da [MIGRATION.md](../../../MIGRATION.md) don bayanan ƙaura na tarihi,
 
 ## Daidaita harshe
 
-Taimakon CLI na gama-gari da saƙonnin binciken matsaloli suna goyan bayan harsuna 45 (`en`, `de`, `es`, `fr`, `it`, `pt-BR`, `nl`, `ru`, `uk`, `ja`, `ko`, `zh-CN`, `zh-TW`, `ar`, `hi`, `pl`, `tr`, `sv`, `vi`, `id`, `af-ZA`, `am-ET`, `ar-EG`, `ar-MA`, `fr-MA`, `fr-SN`, `ha-NG`, `ig-NG`, `mg-MG`, `rw-RW`, `so-SO`, `sw-KE`, `xh-ZA`, `yo-NG`, `zu-ZA`, `bn`, `fa`, `he`, `mr`, `ta`, `te`, `th`, `ur`, `ms`, `fil`) ta hanyar amfani da kundin harsuna da aka haɗa masu lodawa da stdlib. Zaɓin harshe yana duba `--lang`, sannan `LC_ALL`, `LC_MESSAGES`, da `LANG`, yana komawa zuwa `en` a ƙarshe. Alamomin matsayin Nagios (`OK`, `WARNING`, `CRITICAL`, `UNKNOWN`), bayanan aiki, da maɓallan JSON ba su canzawa a duk harsunan.
+Taimakon CLI na gama-gari da saƙonnin binciken matsaloli suna goyan bayan harsuna 48 (`en`, `de`, `es`, `fr`, `it`, `pt-BR`, `nl`, `ru`, `uk`, `ja`, `ko`, `zh-CN`, `zh-TW`, `ar`, `hi`, `pl`, `tr`, `sv`, `vi`, `id`, `af-ZA`, `am-ET`, `ar-EG`, `ar-MA`, `fr-MA`, `fr-SN`, `ha-NG`, `ig-NG`, `mg-MG`, `rw-RW`, `so-SO`, `sw-KE`, `xh-ZA`, `yo-NG`, `zu-ZA`, `bn`, `fa`, `he`, `mr`, `ta`, `te`, `th`, `ur`, `ms`, `fil`, `bs`, `hr`, `sr`) ta hanyar amfani da kundin harsuna da aka haɗa masu lodawa da stdlib. Zaɓin harshe yana duba `--lang`, sannan `LC_ALL`, `LC_MESSAGES`, da `LANG`, yana komawa zuwa `en` a ƙarshe. Alamomin matsayin Nagios (`OK`, `WARNING`, `CRITICAL`, `UNKNOWN`), bayanan aiki, da maɓallan JSON ba su canzawa a duk harsunan.
 
 ## Haɓakawa
 

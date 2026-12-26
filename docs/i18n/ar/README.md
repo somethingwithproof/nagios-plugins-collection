@@ -72,7 +72,7 @@ uv run check_tls_expiry --help
 
 ## التوطين
 
-تدعم مساعدة سطر الأوامر المشتركة والرسائل التشخيصية 45 لغة محلية (`en`, `de`, `es`, `fr`, `it`, `pt-BR`, `nl`, `ru`, `uk`, `ja`, `ko`, `zh-CN`, `zh-TW`, `ar`, `hi`, `pl`, `tr`, `sv`, `vi`, `id`, `af-ZA`, `am-ET`, `ar-EG`, `ar-MA`, `fr-MA`, `fr-SN`, `ha-NG`, `ig-NG`, `mg-MG`, `rw-RW`, `so-SO`, `sw-KE`, `xh-ZA`, `yo-NG`, `zu-ZA`, `bn`, `fa`, `he`, `mr`, `ta`, `te`, `th`, `ur`, `ms`, `fil`) باستخدام فهارس مضمنة تُحمَّل عبر المكتبة القياسية. يتحقق تحديد اللغة المحلية من `--lang`، ثم `LC_ALL` و`LC_MESSAGES` و`LANG`، مع الرجوع إلى `en`. وتبقى بادئات حالة Nagios (`OK`, `WARNING`, `CRITICAL`, `UNKNOWN`) وبيانات الأداء ومفاتيح JSON دون تغيير عبر جميع اللغات المحلية.
+تدعم مساعدة سطر الأوامر المشتركة والرسائل التشخيصية 48 لغة محلية (`en`, `de`, `es`, `fr`, `it`, `pt-BR`, `nl`, `ru`, `uk`, `ja`, `ko`, `zh-CN`, `zh-TW`, `ar`, `hi`, `pl`, `tr`, `sv`, `vi`, `id`, `af-ZA`, `am-ET`, `ar-EG`, `ar-MA`, `fr-MA`, `fr-SN`, `ha-NG`, `ig-NG`, `mg-MG`, `rw-RW`, `so-SO`, `sw-KE`, `xh-ZA`, `yo-NG`, `zu-ZA`, `bn`, `fa`, `he`, `mr`, `ta`, `te`, `th`, `ur`, `ms`, `fil`, `bs`, `hr`, `sr`) باستخدام فهارس مضمنة تُحمَّل عبر المكتبة القياسية. يتحقق تحديد اللغة المحلية من `--lang`، ثم `LC_ALL` و`LC_MESSAGES` و`LANG`، مع الرجوع إلى `en`. وتبقى بادئات حالة Nagios (`OK`, `WARNING`, `CRITICAL`, `UNKNOWN`) وبيانات الأداء ومفاتيح JSON دون تغيير عبر جميع اللغات المحلية.
 
 ## التطوير
 

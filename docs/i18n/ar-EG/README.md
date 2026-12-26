@@ -72,7 +72,7 @@ uv run check_tls_expiry --help
 
 ## الترجمة واللغات (Localization)
 
-مساعدة سطر الأوامر المشتركة ورسائل التشخيص بتدعم 45 لغة ومحلية (`en`, `de`, `es`, `fr`, `it`, `pt-BR`, `nl`, `ru`, `uk`, `ja`, `ko`, `zh-CN`, `zh-TW`, `ar`, `hi`, `pl`, `tr`, `sv`, `vi`, `id`, `af-ZA`, `am-ET`, `ar-EG`, `ar-MA`, `fr-MA`, `fr-SN`, `ha-NG`, `ig-NG`, `mg-MG`, `rw-RW`, `so-SO`, `sw-KE`, `xh-ZA`, `yo-NG`, `zu-ZA`, `bn`, `fa`, `he`, `mr`, `ta`, `te`, `th`, `ur`, `ms`, `fil`) باستخدام كتالوجات مدمجة بتتحمل بالمكتبة القياسية. تحديد اللغة بيدور الأول في `--lang`، بعد كده `LC_ALL` و`LC_MESSAGES` و`LANG`، وبيرجع لـ `en` لو مفيش. بادئات حالة Nagios (`OK`, `WARNING`, `CRITICAL`, `UNKNOWN`) وبيانات الأداء ومفاتيح JSON بتفضل زي ما هي في كل اللغات.
+مساعدة سطر الأوامر المشتركة ورسائل التشخيص بتدعم 48 لغة ومحلية (`en`, `de`, `es`, `fr`, `it`, `pt-BR`, `nl`, `ru`, `uk`, `ja`, `ko`, `zh-CN`, `zh-TW`, `ar`, `hi`, `pl`, `tr`, `sv`, `vi`, `id`, `af-ZA`, `am-ET`, `ar-EG`, `ar-MA`, `fr-MA`, `fr-SN`, `ha-NG`, `ig-NG`, `mg-MG`, `rw-RW`, `so-SO`, `sw-KE`, `xh-ZA`, `yo-NG`, `zu-ZA`, `bn`, `fa`, `he`, `mr`, `ta`, `te`, `th`, `ur`, `ms`, `fil`, `bs`, `hr`, `sr`) باستخدام كتالوجات مدمجة بتتحمل بالمكتبة القياسية. تحديد اللغة بيدور الأول في `--lang`، بعد كده `LC_ALL` و`LC_MESSAGES` و`LANG`، وبيرجع لـ `en` لو مفيش. بادئات حالة Nagios (`OK`, `WARNING`, `CRITICAL`, `UNKNOWN`) وبيانات الأداء ومفاتيح JSON بتفضل زي ما هي في كل اللغات.
 
 ## التطوير
 

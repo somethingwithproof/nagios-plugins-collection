@@ -72,7 +72,7 @@ uv run check_tls_expiry --help
 
 ## የቋንቋ አካባቢያዊነት
 
-የጋራ CLI እገዛ እና የምርመራ መልእክቶች በstdlib የሚጫኑ የተካተቱ ካታሎጎችን በመጠቀም 45 ቋንቋዎችን (`en`, `de`, `es`, `fr`, `it`, `pt-BR`, `nl`, `ru`, `uk`, `ja`, `ko`, `zh-CN`, `zh-TW`, `ar`, `hi`, `pl`, `tr`, `sv`, `vi`, `id`, `af-ZA`, `am-ET`, `ar-EG`, `ar-MA`, `fr-MA`, `fr-SN`, `ha-NG`, `ig-NG`, `mg-MG`, `rw-RW`, `so-SO`, `sw-KE`, `xh-ZA`, `yo-NG`, `zu-ZA`, `bn`, `fa`, `he`, `mr`, `ta`, `te`, `th`, `ur`, `ms`, `fil`) ይደግፋሉ። የቋንቋ አመራረጥ መጀመሪያ `--lang`ን፣ ከዚያ `LC_ALL`፣ `LC_MESSAGES` እና `LANG`ን ይፈትሻል፣ ወደ `en` በመመለስ። የNagios ሁኔታ ቅድመ-ቅጥያዎች (`OK`, `WARNING`, `CRITICAL`, `UNKNOWN`)፣ የአፈጻጸም ውሂብ እና የJSON ቁልፎች በሁሉም ቋንቋዎች ውስጥ ሳይለወጡ ይቆያሉ።
+የጋራ CLI እገዛ እና የምርመራ መልእክቶች በstdlib የሚጫኑ የተካተቱ ካታሎጎችን በመጠቀም 48 ቋንቋዎችን (`en`, `de`, `es`, `fr`, `it`, `pt-BR`, `nl`, `ru`, `uk`, `ja`, `ko`, `zh-CN`, `zh-TW`, `ar`, `hi`, `pl`, `tr`, `sv`, `vi`, `id`, `af-ZA`, `am-ET`, `ar-EG`, `ar-MA`, `fr-MA`, `fr-SN`, `ha-NG`, `ig-NG`, `mg-MG`, `rw-RW`, `so-SO`, `sw-KE`, `xh-ZA`, `yo-NG`, `zu-ZA`, `bn`, `fa`, `he`, `mr`, `ta`, `te`, `th`, `ur`, `ms`, `fil`, `bs`, `hr`, `sr`) ይደግፋሉ። የቋንቋ አመራረጥ መጀመሪያ `--lang`ን፣ ከዚያ `LC_ALL`፣ `LC_MESSAGES` እና `LANG`ን ይፈትሻል፣ ወደ `en` በመመለስ። የNagios ሁኔታ ቅድመ-ቅጥያዎች (`OK`, `WARNING`, `CRITICAL`, `UNKNOWN`)፣ የአፈጻጸም ውሂብ እና የJSON ቁልፎች በሁሉም ቋንቋዎች ውስጥ ሳይለወጡ ይቆያሉ።
 
 ## ልማት
 

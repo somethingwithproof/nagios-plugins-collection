@@ -72,7 +72,7 @@ Consulta [MIGRATION.md](../../../MIGRATION.md) per le note storiche sulla migraz
 
 ## Localizzazione
 
-La guida condivisa della CLI e i messaggi diagnostici supportano 45 lingue (`en`, `de`, `es`, `fr`, `it`, `pt-BR`, `nl`, `ru`, `uk`, `ja`, `ko`, `zh-CN`, `zh-TW`, `ar`, `hi`, `pl`, `tr`, `sv`, `vi`, `id`, `af-ZA`, `am-ET`, `ar-EG`, `ar-MA`, `fr-MA`, `fr-SN`, `ha-NG`, `ig-NG`, `mg-MG`, `rw-RW`, `so-SO`, `sw-KE`, `xh-ZA`, `yo-NG`, `zu-ZA`, `bn`, `fa`, `he`, `mr`, `ta`, `te`, `th`, `ur`, `ms`, `fil`) utilizzando cataloghi integrati caricati tramite stdlib. La risoluzione controlla `--lang`, poi `LC_ALL`, `LC_MESSAGES` e `LANG`, ripiegando su `en`. I prefissi di stato Nagios (`OK`, `WARNING`, `CRITICAL`, `UNKNOWN`), i dati sulle prestazioni e le chiavi JSON restano invariati in tutte le lingue.
+La guida condivisa della CLI e i messaggi diagnostici supportano 48 lingue (`en`, `de`, `es`, `fr`, `it`, `pt-BR`, `nl`, `ru`, `uk`, `ja`, `ko`, `zh-CN`, `zh-TW`, `ar`, `hi`, `pl`, `tr`, `sv`, `vi`, `id`, `af-ZA`, `am-ET`, `ar-EG`, `ar-MA`, `fr-MA`, `fr-SN`, `ha-NG`, `ig-NG`, `mg-MG`, `rw-RW`, `so-SO`, `sw-KE`, `xh-ZA`, `yo-NG`, `zu-ZA`, `bn`, `fa`, `he`, `mr`, `ta`, `te`, `th`, `ur`, `ms`, `fil`, `bs`, `hr`, `sr`) utilizzando cataloghi integrati caricati tramite stdlib. La risoluzione controlla `--lang`, poi `LC_ALL`, `LC_MESSAGES` e `LANG`, ripiegando su `en`. I prefissi di stato Nagios (`OK`, `WARNING`, `CRITICAL`, `UNKNOWN`), i dati sulle prestazioni e le chiavi JSON restano invariati in tutte le lingue.
 
 ## Sviluppo
 

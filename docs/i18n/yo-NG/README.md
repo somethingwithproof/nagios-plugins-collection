@@ -72,7 +72,7 @@ Lo [MIGRATION.md](../../../MIGRATION.md) fún àwọn àkọsílẹ̀ ìṣípò
 
 ## Ìsọdèdè
 
-Ìrànlọ́wọ́ ìlà-àṣẹ àjọpín àti àwọn ìfiránṣẹ́ ìwádìí ṣe àtìlẹ́yìn fún èdè agbègbè 45 (`en`, `de`, `es`, `fr`, `it`, `pt-BR`, `nl`, `ru`, `uk`, `ja`, `ko`, `zh-CN`, `zh-TW`, `ar`, `hi`, `pl`, `tr`, `sv`, `vi`, `id`, `af-ZA`, `am-ET`, `ar-EG`, `ar-MA`, `fr-MA`, `fr-SN`, `ha-NG`, `ig-NG`, `mg-MG`, `rw-RW`, `so-SO`, `sw-KE`, `xh-ZA`, `yo-NG`, `zu-ZA`, `bn`, `fa`, `he`, `mr`, `ta`, `te`, `th`, `ur`, `ms`, `fil`) nípa lílo àwọn àkójọ tí a dì pọ̀ tí stdlib ń gbé jáde. Ìyànjú ń ṣàyẹ̀wò `--lang`, lẹ́yìn náà `LC_ALL`, `LC_MESSAGES`, àti `LANG`, ó sì ń padà sí `en`. Àwọn ìṣáájú ipò Nagios (`OK`, `WARNING`, `CRITICAL`, `UNKNOWN`), dátà iṣẹ́-ṣíṣe, àti àwọn kọ́kọ́rọ́ JSON kò ní yípadà ní gbogbo èdè agbègbè.
+Ìrànlọ́wọ́ ìlà-àṣẹ àjọpín àti àwọn ìfiránṣẹ́ ìwádìí ṣe àtìlẹ́yìn fún èdè agbègbè 48 (`en`, `de`, `es`, `fr`, `it`, `pt-BR`, `nl`, `ru`, `uk`, `ja`, `ko`, `zh-CN`, `zh-TW`, `ar`, `hi`, `pl`, `tr`, `sv`, `vi`, `id`, `af-ZA`, `am-ET`, `ar-EG`, `ar-MA`, `fr-MA`, `fr-SN`, `ha-NG`, `ig-NG`, `mg-MG`, `rw-RW`, `so-SO`, `sw-KE`, `xh-ZA`, `yo-NG`, `zu-ZA`, `bn`, `fa`, `he`, `mr`, `ta`, `te`, `th`, `ur`, `ms`, `fil`, `bs`, `hr`, `sr`) nípa lílo àwọn àkójọ tí a dì pọ̀ tí stdlib ń gbé jáde. Ìyànjú ń ṣàyẹ̀wò `--lang`, lẹ́yìn náà `LC_ALL`, `LC_MESSAGES`, àti `LANG`, ó sì ń padà sí `en`. Àwọn ìṣáájú ipò Nagios (`OK`, `WARNING`, `CRITICAL`, `UNKNOWN`), dátà iṣẹ́-ṣíṣe, àti àwọn kọ́kọ́rọ́ JSON kò ní yípadà ní gbogbo èdè agbègbè.
 
 ## Ìdàgbàsókè
 

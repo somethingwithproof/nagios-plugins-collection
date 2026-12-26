@@ -72,7 +72,7 @@ U adeegso [MIGRATION.md](../../../MIGRATION.md) qoraallada taariikhiga ah ee guu
 
 ## Luqadeynta
 
-Caawimaadda CLI ee la wadaago iyo farriimaha baaritaanku waxay taageeraan 45 luqadood (`en`, `de`, `es`, `fr`, `it`, `pt-BR`, `nl`, `ru`, `uk`, `ja`, `ko`, `zh-CN`, `zh-TW`, `ar`, `hi`, `pl`, `tr`, `sv`, `vi`, `id`, `af-ZA`, `am-ET`, `ar-EG`, `ar-MA`, `fr-MA`, `fr-SN`, `ha-NG`, `ig-NG`, `mg-MG`, `rw-RW`, `so-SO`, `sw-KE`, `xh-ZA`, `yo-NG`, `zu-ZA`, `bn`, `fa`, `he`, `mr`, `ta`, `te`, `th`, `ur`, `ms`, `fil`) iyadoo la adeegsanayo buugaag-yar (catalogs) ku jira oo lagu soo raro stdlib. Xallintu waxay hubisaa `--lang`, ka dib `LC_ALL`, `LC_MESSAGES`, iyo `LANG`, iyadoo ku noqonaysa `en`. Horgalayaasha xaaladda Nagios (`OK`, `WARNING`, `CRITICAL`, `UNKNOWN`), xogta waxqabadka, iyo furayaasha JSON lama beddelo dhammaan luqadaha.
+Caawimaadda CLI ee la wadaago iyo farriimaha baaritaanku waxay taageeraan 48 luqadood (`en`, `de`, `es`, `fr`, `it`, `pt-BR`, `nl`, `ru`, `uk`, `ja`, `ko`, `zh-CN`, `zh-TW`, `ar`, `hi`, `pl`, `tr`, `sv`, `vi`, `id`, `af-ZA`, `am-ET`, `ar-EG`, `ar-MA`, `fr-MA`, `fr-SN`, `ha-NG`, `ig-NG`, `mg-MG`, `rw-RW`, `so-SO`, `sw-KE`, `xh-ZA`, `yo-NG`, `zu-ZA`, `bn`, `fa`, `he`, `mr`, `ta`, `te`, `th`, `ur`, `ms`, `fil`, `bs`, `hr`, `sr`) iyadoo la adeegsanayo buugaag-yar (catalogs) ku jira oo lagu soo raro stdlib. Xallintu waxay hubisaa `--lang`, ka dib `LC_ALL`, `LC_MESSAGES`, iyo `LANG`, iyadoo ku noqonaysa `en`. Horgalayaasha xaaladda Nagios (`OK`, `WARNING`, `CRITICAL`, `UNKNOWN`), xogta waxqabadka, iyo furayaasha JSON lama beddelo dhammaan luqadaha.
 
 ## Horumarinta
 

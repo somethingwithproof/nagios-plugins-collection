@@ -72,7 +72,7 @@ Kubernetes または Nomad 上でチェックを実行するには、[charts/nag
 
 ## ローカライズ
 
-共通の CLI ヘルプおよび診断メッセージは、バンドルされた標準ライブラリ読み込み式のカタログを使用して 45 ロケール（`en`, `de`, `es`, `fr`, `it`, `pt-BR`, `nl`, `ru`, `uk`, `ja`, `ko`, `zh-CN`, `zh-TW`, `ar`, `hi`, `pl`, `tr`, `sv`, `vi`, `id`, `af-ZA`, `am-ET`, `ar-EG`, `ar-MA`, `fr-MA`, `fr-SN`, `ha-NG`, `ig-NG`, `mg-MG`, `rw-RW`, `so-SO`, `sw-KE`, `xh-ZA`, `yo-NG`, `zu-ZA`, `bn`, `fa`, `he`, `mr`, `ta`, `te`, `th`, `ur`, `ms`, `fil`）に対応しています。解決時は `--lang`、次に `LC_ALL`、`LC_MESSAGES`、`LANG` の順に確認し、`en` にフォールバックします。Nagios のステータスプレフィックス（`OK`、`WARNING`、`CRITICAL`、`UNKNOWN`）、パフォーマンスデータ、および JSON キーはすべてのロケールで変更されません。
+共通の CLI ヘルプおよび診断メッセージは、バンドルされた標準ライブラリ読み込み式のカタログを使用して 48 ロケール（`en`, `de`, `es`, `fr`, `it`, `pt-BR`, `nl`, `ru`, `uk`, `ja`, `ko`, `zh-CN`, `zh-TW`, `ar`, `hi`, `pl`, `tr`, `sv`, `vi`, `id`, `af-ZA`, `am-ET`, `ar-EG`, `ar-MA`, `fr-MA`, `fr-SN`, `ha-NG`, `ig-NG`, `mg-MG`, `rw-RW`, `so-SO`, `sw-KE`, `xh-ZA`, `yo-NG`, `zu-ZA`, `bn`, `fa`, `he`, `mr`, `ta`, `te`, `th`, `ur`, `ms`, `fil`, `bs`, `hr`, `sr`）に対応しています。解決時は `--lang`、次に `LC_ALL`、`LC_MESSAGES`、`LANG` の順に確認し、`en` にフォールバックします。Nagios のステータスプレフィックス（`OK`、`WARNING`、`CRITICAL`、`UNKNOWN`）、パフォーマンスデータ、および JSON キーはすべてのロケールで変更されません。
 
 ## 開発
 

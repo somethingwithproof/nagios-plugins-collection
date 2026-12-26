@@ -72,7 +72,7 @@ uv run check_tls_expiry --help
 
 ## การรองรับหลายภาษา (Localization)
 
-ข้อความช่วยเหลือของ CLI และข้อความวินิจฉัยร่วมกันรองรับ 45 ภาษา (`en`, `de`, `es`, `fr`, `it`, `pt-BR`, `nl`, `ru`, `uk`, `ja`, `ko`, `zh-CN`, `zh-TW`, `ar`, `hi`, `pl`, `tr`, `sv`, `vi`, `id`, `af-ZA`, `am-ET`, `ar-EG`, `ar-MA`, `fr-MA`, `fr-SN`, `ha-NG`, `ig-NG`, `mg-MG`, `rw-RW`, `so-SO`, `sw-KE`, `xh-ZA`, `yo-NG`, `zu-ZA`, `bn`, `fa`, `he`, `mr`, `ta`, `te`, `th`, `ur`, `ms`, `fil`) โดยใช้แค็ตตาล็อกที่รวมมาในชุดและโหลดผ่านไลบรารีมาตรฐาน การตรวจสอบภาษาจะเช็ก `--lang` ตามด้วย `LC_ALL`, `LC_MESSAGES` และ `LANG` และใช้ `en` เป็นค่าเริ่มต้น คำนำหน้าสถานะของ Nagios (`OK`, `WARNING`, `CRITICAL`, `UNKNOWN`), ข้อมูลประสิทธิภาพ (performance data) และคีย์ JSON จะยังคงเดิมในทุกภาษา
+ข้อความช่วยเหลือของ CLI และข้อความวินิจฉัยร่วมกันรองรับ 48 ภาษา (`en`, `de`, `es`, `fr`, `it`, `pt-BR`, `nl`, `ru`, `uk`, `ja`, `ko`, `zh-CN`, `zh-TW`, `ar`, `hi`, `pl`, `tr`, `sv`, `vi`, `id`, `af-ZA`, `am-ET`, `ar-EG`, `ar-MA`, `fr-MA`, `fr-SN`, `ha-NG`, `ig-NG`, `mg-MG`, `rw-RW`, `so-SO`, `sw-KE`, `xh-ZA`, `yo-NG`, `zu-ZA`, `bn`, `fa`, `he`, `mr`, `ta`, `te`, `th`, `ur`, `ms`, `fil`, `bs`, `hr`, `sr`) โดยใช้แค็ตตาล็อกที่รวมมาในชุดและโหลดผ่านไลบรารีมาตรฐาน การตรวจสอบภาษาจะเช็ก `--lang` ตามด้วย `LC_ALL`, `LC_MESSAGES` และ `LANG` และใช้ `en` เป็นค่าเริ่มต้น คำนำหน้าสถานะของ Nagios (`OK`, `WARNING`, `CRITICAL`, `UNKNOWN`), ข้อมูลประสิทธิภาพ (performance data) และคีย์ JSON จะยังคงเดิมในทุกภาษา
 
 ## การพัฒนา
 

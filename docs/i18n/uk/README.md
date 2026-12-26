@@ -72,7 +72,7 @@ uv run check_tls_expiry --help
 
 ## Локалізація
 
-Спільна довідка CLI та діагностичні повідомлення підтримують 45 мов (`en`, `de`, `es`, `fr`, `it`, `pt-BR`, `nl`, `ru`, `uk`, `ja`, `ko`, `zh-CN`, `zh-TW`, `ar`, `hi`, `pl`, `tr`, `sv`, `vi`, `id`, `af-ZA`, `am-ET`, `ar-EG`, `ar-MA`, `fr-MA`, `fr-SN`, `ha-NG`, `ig-NG`, `mg-MG`, `rw-RW`, `so-SO`, `sw-KE`, `xh-ZA`, `yo-NG`, `zu-ZA`, `bn`, `fa`, `he`, `mr`, `ta`, `te`, `th`, `ur`, `ms`, `fil`) за допомогою вбудованих каталогів, що завантажуються через стандартну бібліотеку (stdlib). Визначення локалі перевіряє `--lang`, далі `LC_ALL`, `LC_MESSAGES` і `LANG`, із переходом до `en` за замовчуванням. Префікси статусу Nagios (`OK`, `WARNING`, `CRITICAL`, `UNKNOWN`), дані продуктивності та ключі JSON залишаються незмінними в усіх локалях.
+Спільна довідка CLI та діагностичні повідомлення підтримують 48 мов (`en`, `de`, `es`, `fr`, `it`, `pt-BR`, `nl`, `ru`, `uk`, `ja`, `ko`, `zh-CN`, `zh-TW`, `ar`, `hi`, `pl`, `tr`, `sv`, `vi`, `id`, `af-ZA`, `am-ET`, `ar-EG`, `ar-MA`, `fr-MA`, `fr-SN`, `ha-NG`, `ig-NG`, `mg-MG`, `rw-RW`, `so-SO`, `sw-KE`, `xh-ZA`, `yo-NG`, `zu-ZA`, `bn`, `fa`, `he`, `mr`, `ta`, `te`, `th`, `ur`, `ms`, `fil`, `bs`, `hr`, `sr`) за допомогою вбудованих каталогів, що завантажуються через стандартну бібліотеку (stdlib). Визначення локалі перевіряє `--lang`, далі `LC_ALL`, `LC_MESSAGES` і `LANG`, із переходом до `en` за замовчуванням. Префікси статусу Nagios (`OK`, `WARNING`, `CRITICAL`, `UNKNOWN`), дані продуктивності та ключі JSON залишаються незмінними в усіх локалях.
 
 ## Розробка
 

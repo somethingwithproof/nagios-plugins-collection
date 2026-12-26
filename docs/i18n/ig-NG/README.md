@@ -72,7 +72,7 @@ Jiri [MIGRATION.md](../../../MIGRATION.md) maka ndetu mbufe akụkọ ihe mere e
 
 ## Nhazi asụsụ mpaghara
 
-Enyemaka CLI na ozi nnyocha nkekọrịta na-akwado asụsụ mpaghara 45 (`en`, `de`, `es`, `fr`, `it`, `pt-BR`, `nl`, `ru`, `uk`, `ja`, `ko`, `zh-CN`, `zh-TW`, `ar`, `hi`, `pl`, `tr`, `sv`, `vi`, `id`, `af-ZA`, `am-ET`, `ar-EG`, `ar-MA`, `fr-MA`, `fr-SN`, `ha-NG`, `ig-NG`, `mg-MG`, `rw-RW`, `so-SO`, `sw-KE`, `xh-ZA`, `yo-NG`, `zu-ZA`, `bn`, `fa`, `he`, `mr`, `ta`, `te`, `th`, `ur`, `ms`, `fil`) site n'iji katalọgụ jikọtara nke stdlib na-ebunye. Mkpebi asụsụ na-enyocha `--lang`, wee `LC_ALL`, `LC_MESSAGES`, na `LANG`, wee laghachi na `en`. Okwu mbido ọkwa Nagios (`OK`, `WARNING`, `CRITICAL`, `UNKNOWN`), data arụmọrụ, na igodo JSON anaghị agbanwe n'asụsụ mpaghara niile.
+Enyemaka CLI na ozi nnyocha nkekọrịta na-akwado asụsụ mpaghara 48 (`en`, `de`, `es`, `fr`, `it`, `pt-BR`, `nl`, `ru`, `uk`, `ja`, `ko`, `zh-CN`, `zh-TW`, `ar`, `hi`, `pl`, `tr`, `sv`, `vi`, `id`, `af-ZA`, `am-ET`, `ar-EG`, `ar-MA`, `fr-MA`, `fr-SN`, `ha-NG`, `ig-NG`, `mg-MG`, `rw-RW`, `so-SO`, `sw-KE`, `xh-ZA`, `yo-NG`, `zu-ZA`, `bn`, `fa`, `he`, `mr`, `ta`, `te`, `th`, `ur`, `ms`, `fil`, `bs`, `hr`, `sr`) site n'iji katalọgụ jikọtara nke stdlib na-ebunye. Mkpebi asụsụ na-enyocha `--lang`, wee `LC_ALL`, `LC_MESSAGES`, na `LANG`, wee laghachi na `en`. Okwu mbido ọkwa Nagios (`OK`, `WARNING`, `CRITICAL`, `UNKNOWN`), data arụmọrụ, na igodo JSON anaghị agbanwe n'asụsụ mpaghara niile.
 
 ## Mmepe
 

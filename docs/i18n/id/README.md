@@ -72,7 +72,7 @@ Gunakan [MIGRATION.md](../../../MIGRATION.md) untuk catatan migrasi historis, te
 
 ## Pelokalan
 
-Bantuan CLI bersama dan pesan diagnostik mendukung 45 lokal (`en`, `de`, `es`, `fr`, `it`, `pt-BR`, `nl`, `ru`, `uk`, `ja`, `ko`, `zh-CN`, `zh-TW`, `ar`, `hi`, `pl`, `tr`, `sv`, `vi`, `id`, `af-ZA`, `am-ET`, `ar-EG`, `ar-MA`, `fr-MA`, `fr-SN`, `ha-NG`, `ig-NG`, `mg-MG`, `rw-RW`, `so-SO`, `sw-KE`, `xh-ZA`, `yo-NG`, `zu-ZA`, `bn`, `fa`, `he`, `mr`, `ta`, `te`, `th`, `ur`, `ms`, `fil`) menggunakan katalog bawaan yang dimuat oleh stdlib. Resolusi memeriksa `--lang`, lalu `LC_ALL`, `LC_MESSAGES`, dan `LANG`, dengan fallback ke `en`. Awalan status Nagios (`OK`, `WARNING`, `CRITICAL`, `UNKNOWN`), data performa, dan kunci JSON tetap tidak berubah di semua lokal.
+Bantuan CLI bersama dan pesan diagnostik mendukung 48 lokal (`en`, `de`, `es`, `fr`, `it`, `pt-BR`, `nl`, `ru`, `uk`, `ja`, `ko`, `zh-CN`, `zh-TW`, `ar`, `hi`, `pl`, `tr`, `sv`, `vi`, `id`, `af-ZA`, `am-ET`, `ar-EG`, `ar-MA`, `fr-MA`, `fr-SN`, `ha-NG`, `ig-NG`, `mg-MG`, `rw-RW`, `so-SO`, `sw-KE`, `xh-ZA`, `yo-NG`, `zu-ZA`, `bn`, `fa`, `he`, `mr`, `ta`, `te`, `th`, `ur`, `ms`, `fil`, `bs`, `hr`, `sr`) menggunakan katalog bawaan yang dimuat oleh stdlib. Resolusi memeriksa `--lang`, lalu `LC_ALL`, `LC_MESSAGES`, dan `LANG`, dengan fallback ke `en`. Awalan status Nagios (`OK`, `WARNING`, `CRITICAL`, `UNKNOWN`), data performa, dan kunci JSON tetap tidak berubah di semua lokal.
 
 ## Pengembangan
 

@@ -72,7 +72,7 @@ Använd [MIGRATION.md](../../../MIGRATION.md) för historiska migreringsanteckni
 
 ## Lokalisering
 
-Gemensam CLI-hjälp och diagnostikmeddelanden stöder 45 språkversioner (`en`, `de`, `es`, `fr`, `it`, `pt-BR`, `nl`, `ru`, `uk`, `ja`, `ko`, `zh-CN`, `zh-TW`, `ar`, `hi`, `pl`, `tr`, `sv`, `vi`, `id`, `af-ZA`, `am-ET`, `ar-EG`, `ar-MA`, `fr-MA`, `fr-SN`, `ha-NG`, `ig-NG`, `mg-MG`, `rw-RW`, `so-SO`, `sw-KE`, `xh-ZA`, `yo-NG`, `zu-ZA`, `bn`, `fa`, `he`, `mr`, `ta`, `te`, `th`, `ur`, `ms`, `fil`) med inbyggda kataloger som laddas via standardbiblioteket. Upplösningen kontrollerar `--lang`, sedan `LC_ALL`, `LC_MESSAGES` och `LANG`, och faller tillbaka till `en`. Nagios statusprefix (`OK`, `WARNING`, `CRITICAL`, `UNKNOWN`), prestandadata och JSON-nycklar förblir oförändrade på alla språkversioner.
+Gemensam CLI-hjälp och diagnostikmeddelanden stöder 48 språkversioner (`en`, `de`, `es`, `fr`, `it`, `pt-BR`, `nl`, `ru`, `uk`, `ja`, `ko`, `zh-CN`, `zh-TW`, `ar`, `hi`, `pl`, `tr`, `sv`, `vi`, `id`, `af-ZA`, `am-ET`, `ar-EG`, `ar-MA`, `fr-MA`, `fr-SN`, `ha-NG`, `ig-NG`, `mg-MG`, `rw-RW`, `so-SO`, `sw-KE`, `xh-ZA`, `yo-NG`, `zu-ZA`, `bn`, `fa`, `he`, `mr`, `ta`, `te`, `th`, `ur`, `ms`, `fil`, `bs`, `hr`, `sr`) med inbyggda kataloger som laddas via standardbiblioteket. Upplösningen kontrollerar `--lang`, sedan `LC_ALL`, `LC_MESSAGES` och `LANG`, och faller tillbaka till `en`. Nagios statusprefix (`OK`, `WARNING`, `CRITICAL`, `UNKNOWN`), prestandadata och JSON-nycklar förblir oförändrade på alla språkversioner.
 
 ## Utveckling
 
