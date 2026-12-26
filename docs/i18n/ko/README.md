@@ -72,7 +72,7 @@ Kubernetes 또는 Nomad에서 검사를 실행하려면 [charts/nagios-plugins-c
 
 ## 지역화
 
-공유 CLI 도움말과 진단 메시지는 번들된 stdlib 로드 카탈로그를 사용하여 45개 로캘(`en`, `de`, `es`, `fr`, `it`, `pt-BR`, `nl`, `ru`, `uk`, `ja`, `ko`, `zh-CN`, `zh-TW`, `ar`, `hi`, `pl`, `tr`, `sv`, `vi`, `id`, `af-ZA`, `am-ET`, `ar-EG`, `ar-MA`, `fr-MA`, `fr-SN`, `ha-NG`, `ig-NG`, `mg-MG`, `rw-RW`, `so-SO`, `sw-KE`, `xh-ZA`, `yo-NG`, `zu-ZA`, `bn`, `fa`, `he`, `mr`, `ta`, `te`, `th`, `ur`, `ms`, `fil`)을 지원합니다. 로캘 확인은 `--lang`, `LC_ALL`, `LC_MESSAGES`, `LANG` 순서로 확인하며 기본값은 `en`입니다. Nagios 상태 접두사(`OK`, `WARNING`, `CRITICAL`, `UNKNOWN`), 성능 데이터 및 JSON 키는 모든 로캘에서 동일하게 유지됩니다.
+공유 CLI 도움말과 진단 메시지는 번들된 stdlib 로드 카탈로그를 사용하여 48개 로캘(`en`, `de`, `es`, `fr`, `it`, `pt-BR`, `nl`, `ru`, `uk`, `ja`, `ko`, `zh-CN`, `zh-TW`, `ar`, `hi`, `pl`, `tr`, `sv`, `vi`, `id`, `af-ZA`, `am-ET`, `ar-EG`, `ar-MA`, `fr-MA`, `fr-SN`, `ha-NG`, `ig-NG`, `mg-MG`, `rw-RW`, `so-SO`, `sw-KE`, `xh-ZA`, `yo-NG`, `zu-ZA`, `bn`, `fa`, `he`, `mr`, `ta`, `te`, `th`, `ur`, `ms`, `fil`, `bs`, `hr`, `sr`)을 지원합니다. 로캘 확인은 `--lang`, `LC_ALL`, `LC_MESSAGES`, `LANG` 순서로 확인하며 기본값은 `en`입니다. Nagios 상태 접두사(`OK`, `WARNING`, `CRITICAL`, `UNKNOWN`), 성능 데이터 및 JSON 키는 모든 로캘에서 동일하게 유지됩니다.
 
 ## 개발
 

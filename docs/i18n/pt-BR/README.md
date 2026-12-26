@@ -72,7 +72,7 @@ Use [MIGRATION.md](../../../MIGRATION.md) para notas históricas de migração, 
 
 ## Localização
 
-A ajuda compartilhada da CLI e as mensagens de diagnóstico oferecem suporte a 45 idiomas (`en`, `de`, `es`, `fr`, `it`, `pt-BR`, `nl`, `ru`, `uk`, `ja`, `ko`, `zh-CN`, `zh-TW`, `ar`, `hi`, `pl`, `tr`, `sv`, `vi`, `id`, `af-ZA`, `am-ET`, `ar-EG`, `ar-MA`, `fr-MA`, `fr-SN`, `ha-NG`, `ig-NG`, `mg-MG`, `rw-RW`, `so-SO`, `sw-KE`, `xh-ZA`, `yo-NG`, `zu-ZA`, `bn`, `fa`, `he`, `mr`, `ta`, `te`, `th`, `ur`, `ms`, `fil`) usando catálogos empacotados carregados com a biblioteca padrão. A resolução verifica `--lang`, depois `LC_ALL`, `LC_MESSAGES` e `LANG`, recorrendo a `en` como padrão. Prefixos de status do Nagios (`OK`, `WARNING`, `CRITICAL`, `UNKNOWN`), dados de desempenho e chaves JSON permanecem inalterados em todos os idiomas.
+A ajuda compartilhada da CLI e as mensagens de diagnóstico oferecem suporte a 48 idiomas (`en`, `de`, `es`, `fr`, `it`, `pt-BR`, `nl`, `ru`, `uk`, `ja`, `ko`, `zh-CN`, `zh-TW`, `ar`, `hi`, `pl`, `tr`, `sv`, `vi`, `id`, `af-ZA`, `am-ET`, `ar-EG`, `ar-MA`, `fr-MA`, `fr-SN`, `ha-NG`, `ig-NG`, `mg-MG`, `rw-RW`, `so-SO`, `sw-KE`, `xh-ZA`, `yo-NG`, `zu-ZA`, `bn`, `fa`, `he`, `mr`, `ta`, `te`, `th`, `ur`, `ms`, `fil`, `bs`, `hr`, `sr`) usando catálogos empacotados carregados com a biblioteca padrão. A resolução verifica `--lang`, depois `LC_ALL`, `LC_MESSAGES` e `LANG`, recorrendo a `en` como padrão. Prefixos de status do Nagios (`OK`, `WARNING`, `CRITICAL`, `UNKNOWN`), dados de desempenho e chaves JSON permanecem inalterados em todos os idiomas.
 
 ## Desenvolvimento
 

@@ -72,7 +72,7 @@ uv run check_tls_expiry --help
 
 ## לוקליזציה
 
-עזרת ה-CLI המשותפת והודעות האבחון תומכים ב-45 לוקאלים (`en`, `de`, `es`, `fr`, `it`, `pt-BR`, `nl`, `ru`, `uk`, `ja`, `ko`, `zh-CN`, `zh-TW`, `ar`, `hi`, `pl`, `tr`, `sv`, `vi`, `id`, `af-ZA`, `am-ET`, `ar-EG`, `ar-MA`, `fr-MA`, `fr-SN`, `ha-NG`, `ig-NG`, `mg-MG`, `rw-RW`, `so-SO`, `sw-KE`, `xh-ZA`, `yo-NG`, `zu-ZA`, `bn`, `fa`, `he`, `mr`, `ta`, `te`, `th`, `ur`, `ms`, `fil`) באמצעות קטלוגים מובנים הנטענים מהספרייה הסטנדרטית. הזיהוי בודק את `--lang`, לאחר מכן `LC_ALL`, `LC_MESSAGES`, ו-`LANG`, וחוזר לברירת המחדל `en`. קידומות הסטטוס של Nagios (`OK`, `WARNING`, `CRITICAL`, `UNKNOWN`), נתוני ביצועים ומפתחות JSON נותרים ללא שינוי בכל הלוקאלים.
+עזרת ה-CLI המשותפת והודעות האבחון תומכים ב-48 לוקאלים (`en`, `de`, `es`, `fr`, `it`, `pt-BR`, `nl`, `ru`, `uk`, `ja`, `ko`, `zh-CN`, `zh-TW`, `ar`, `hi`, `pl`, `tr`, `sv`, `vi`, `id`, `af-ZA`, `am-ET`, `ar-EG`, `ar-MA`, `fr-MA`, `fr-SN`, `ha-NG`, `ig-NG`, `mg-MG`, `rw-RW`, `so-SO`, `sw-KE`, `xh-ZA`, `yo-NG`, `zu-ZA`, `bn`, `fa`, `he`, `mr`, `ta`, `te`, `th`, `ur`, `ms`, `fil`, `bs`, `hr`, `sr`) באמצעות קטלוגים מובנים הנטענים מהספרייה הסטנדרטית. הזיהוי בודק את `--lang`, לאחר מכן `LC_ALL`, `LC_MESSAGES`, ו-`LANG`, וחוזר לברירת המחדל `en`. קידומות הסטטוס של Nagios (`OK`, `WARNING`, `CRITICAL`, `UNKNOWN`), נתוני ביצועים ומפתחות JSON נותרים ללא שינוי בכל הלוקאלים.
 
 ## פיתוח
 

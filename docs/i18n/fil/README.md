@@ -72,7 +72,7 @@ Gamitin ang [MIGRATION.md](../../../MIGRATION.md) para sa mga nakaraang tala sa 
 
 ## Localization
 
-Sinusuportahan ng nakabahaging tulong sa CLI at mga mensahe ng diagnostic ang 45 locale (`en`, `de`, `es`, `fr`, `it`, `pt-BR`, `nl`, `ru`, `uk`, `ja`, `ko`, `zh-CN`, `zh-TW`, `ar`, `hi`, `pl`, `tr`, `sv`, `vi`, `id`, `af-ZA`, `am-ET`, `ar-EG`, `ar-MA`, `fr-MA`, `fr-SN`, `ha-NG`, `ig-NG`, `mg-MG`, `rw-RW`, `so-SO`, `sw-KE`, `xh-ZA`, `yo-NG`, `zu-ZA`, `bn`, `fa`, `he`, `mr`, `ta`, `te`, `th`, `ur`, `ms`, `fil`) gamit ang mga naka-bundle na catalog na ni-load ng stdlib. Sinusuri ng pagresolba ang `--lang`, pagkatapos ay `LC_ALL`, `LC_MESSAGES`, at `LANG`, at bumabalik sa `en`. Nananatiling hindi nagbabago sa lahat ng locale ang mga Nagios status prefix (`OK`, `WARNING`, `CRITICAL`, `UNKNOWN`), performance data, at mga JSON key.
+Sinusuportahan ng nakabahaging tulong sa CLI at mga mensahe ng diagnostic ang 48 locale (`en`, `de`, `es`, `fr`, `it`, `pt-BR`, `nl`, `ru`, `uk`, `ja`, `ko`, `zh-CN`, `zh-TW`, `ar`, `hi`, `pl`, `tr`, `sv`, `vi`, `id`, `af-ZA`, `am-ET`, `ar-EG`, `ar-MA`, `fr-MA`, `fr-SN`, `ha-NG`, `ig-NG`, `mg-MG`, `rw-RW`, `so-SO`, `sw-KE`, `xh-ZA`, `yo-NG`, `zu-ZA`, `bn`, `fa`, `he`, `mr`, `ta`, `te`, `th`, `ur`, `ms`, `fil`, `bs`, `hr`, `sr`) gamit ang mga naka-bundle na catalog na ni-load ng stdlib. Sinusuri ng pagresolba ang `--lang`, pagkatapos ay `LC_ALL`, `LC_MESSAGES`, at `LANG`, at bumabalik sa `en`. Nananatiling hindi nagbabago sa lahat ng locale ang mga Nagios status prefix (`OK`, `WARNING`, `CRITICAL`, `UNKNOWN`), performance data, at mga JSON key.
 
 ## Pag-develop
 

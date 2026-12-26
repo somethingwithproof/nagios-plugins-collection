@@ -72,7 +72,7 @@ Sebenzisa i-[MIGRATION.md](../../../MIGRATION.md) ukuze uthole amanothi omlando 
 
 ## Ukuhunyushelwa ezilimini zendawo
 
-Usizo lwe-CLI olwabiwe nemilayezo yokuxilonga kusekela izilimi zendawo ezingu-45 (`en`, `de`, `es`, `fr`, `it`, `pt-BR`, `nl`, `ru`, `uk`, `ja`, `ko`, `zh-CN`, `zh-TW`, `ar`, `hi`, `pl`, `tr`, `sv`, `vi`, `id`, `af-ZA`, `am-ET`, `ar-EG`, `ar-MA`, `fr-MA`, `fr-SN`, `ha-NG`, `ig-NG`, `mg-MG`, `rw-RW`, `so-SO`, `sw-KE`, `xh-ZA`, `yo-NG`, `zu-ZA`, `bn`, `fa`, `he`, `mr`, `ta`, `te`, `th`, `ur`, `ms`, `fil`) kusetshenziswa amakhathalogi ahlanganiswe nalolu hlelo alayishwa nge-stdlib. Ukukhethwa kolimi kuhlolwa ku-`--lang`, kulandele i-`LC_ALL`, i-`LC_MESSAGES`, ne-`LANG`, kubuyele ku-`en`. Iziqalo zesimo ze-Nagios (`OK`, `WARNING`, `CRITICAL`, `UNKNOWN`), idatha yokusebenza, nokhiye be-JSON bahlala bengashintshile kuzo zonke izilimi zendawo.
+Usizo lwe-CLI olwabiwe nemilayezo yokuxilonga kusekela izilimi zendawo ezingu-48 (`en`, `de`, `es`, `fr`, `it`, `pt-BR`, `nl`, `ru`, `uk`, `ja`, `ko`, `zh-CN`, `zh-TW`, `ar`, `hi`, `pl`, `tr`, `sv`, `vi`, `id`, `af-ZA`, `am-ET`, `ar-EG`, `ar-MA`, `fr-MA`, `fr-SN`, `ha-NG`, `ig-NG`, `mg-MG`, `rw-RW`, `so-SO`, `sw-KE`, `xh-ZA`, `yo-NG`, `zu-ZA`, `bn`, `fa`, `he`, `mr`, `ta`, `te`, `th`, `ur`, `ms`, `fil`, `bs`, `hr`, `sr`) kusetshenziswa amakhathalogi ahlanganiswe nalolu hlelo alayishwa nge-stdlib. Ukukhethwa kolimi kuhlolwa ku-`--lang`, kulandele i-`LC_ALL`, i-`LC_MESSAGES`, ne-`LANG`, kubuyele ku-`en`. Iziqalo zesimo ze-Nagios (`OK`, `WARNING`, `CRITICAL`, `UNKNOWN`), idatha yokusebenza, nokhiye be-JSON bahlala bengashintshile kuzo zonke izilimi zendawo.
 
 ## Ukuthuthukiswa
 

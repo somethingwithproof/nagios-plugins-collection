@@ -72,7 +72,7 @@ Tham khảo [MIGRATION.md](../../../MIGRATION.md) để xem ghi chú chuyển đ
 
 ## Bản địa hóa
 
-Trợ giúp CLI dùng chung và các thông báo chẩn đoán hỗ trợ 45 ngôn ngữ/vùng (`en`, `de`, `es`, `fr`, `it`, `pt-BR`, `nl`, `ru`, `uk`, `ja`, `ko`, `zh-CN`, `zh-TW`, `ar`, `hi`, `pl`, `tr`, `sv`, `vi`, `id`, `af-ZA`, `am-ET`, `ar-EG`, `ar-MA`, `fr-MA`, `fr-SN`, `ha-NG`, `ig-NG`, `mg-MG`, `rw-RW`, `so-SO`, `sw-KE`, `xh-ZA`, `yo-NG`, `zu-ZA`, `bn`, `fa`, `he`, `mr`, `ta`, `te`, `th`, `ur`, `ms`, `fil`) bằng các danh mục đi kèm được nạp qua thư viện chuẩn. Thứ tự phân giải kiểm tra `--lang`, sau đó đến `LC_ALL`, `LC_MESSAGES` và `LANG`, rồi dự phòng về `en`. Các tiền tố trạng thái Nagios (`OK`, `WARNING`, `CRITICAL`, `UNKNOWN`), dữ liệu hiệu năng và các khóa JSON vẫn giữ nguyên trên mọi ngôn ngữ.
+Trợ giúp CLI dùng chung và các thông báo chẩn đoán hỗ trợ 48 ngôn ngữ/vùng (`en`, `de`, `es`, `fr`, `it`, `pt-BR`, `nl`, `ru`, `uk`, `ja`, `ko`, `zh-CN`, `zh-TW`, `ar`, `hi`, `pl`, `tr`, `sv`, `vi`, `id`, `af-ZA`, `am-ET`, `ar-EG`, `ar-MA`, `fr-MA`, `fr-SN`, `ha-NG`, `ig-NG`, `mg-MG`, `rw-RW`, `so-SO`, `sw-KE`, `xh-ZA`, `yo-NG`, `zu-ZA`, `bn`, `fa`, `he`, `mr`, `ta`, `te`, `th`, `ur`, `ms`, `fil`, `bs`, `hr`, `sr`) bằng các danh mục đi kèm được nạp qua thư viện chuẩn. Thứ tự phân giải kiểm tra `--lang`, sau đó đến `LC_ALL`, `LC_MESSAGES` và `LANG`, rồi dự phòng về `en`. Các tiền tố trạng thái Nagios (`OK`, `WARNING`, `CRITICAL`, `UNKNOWN`), dữ liệu hiệu năng và các khóa JSON vẫn giữ nguyên trên mọi ngôn ngữ.
 
 ## Phát triển
 

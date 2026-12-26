@@ -72,7 +72,7 @@ Kubernetes లేదా Nomadపై తనిఖీలను అమలు చే
 
 ## స్థానికీకరణ
 
-భాగస్వామ్య CLI సహాయం మరియు డయాగ్నస్టిక్ సందేశాలు బండిల్ చేసిన stdlib-లోడ్ చేసిన కేటలాగ్‌లను ఉపయోగించి 45 లోకేల్స్‌కు (`en`, `de`, `es`, `fr`, `it`, `pt-BR`, `nl`, `ru`, `uk`, `ja`, `ko`, `zh-CN`, `zh-TW`, `ar`, `hi`, `pl`, `tr`, `sv`, `vi`, `id`, `af-ZA`, `am-ET`, `ar-EG`, `ar-MA`, `fr-MA`, `fr-SN`, `ha-NG`, `ig-NG`, `mg-MG`, `rw-RW`, `so-SO`, `sw-KE`, `xh-ZA`, `yo-NG`, `zu-ZA`, `bn`, `fa`, `he`, `mr`, `ta`, `te`, `th`, `ur`, `ms`, `fil`) మద్దతు ఇస్తాయి. నిర్ధారణ `--lang`, ఆపై `LC_ALL`, `LC_MESSAGES`, మరియు `LANG`లను తనిఖీ చేసి, చివరకు `en`కు తిరిగి వస్తుంది. Nagios స్థితి ఉపసర్గలు (`OK`, `WARNING`, `CRITICAL`, `UNKNOWN`), పనితీరు డేటా మరియు JSON కీలు అన్ని లోకేల్స్‌లో మారకుండా అలాగే ఉంటాయి.
+భాగస్వామ్య CLI సహాయం మరియు డయాగ్నస్టిక్ సందేశాలు బండిల్ చేసిన stdlib-లోడ్ చేసిన కేటలాగ్‌లను ఉపయోగించి 48 లోకేల్స్‌కు (`en`, `de`, `es`, `fr`, `it`, `pt-BR`, `nl`, `ru`, `uk`, `ja`, `ko`, `zh-CN`, `zh-TW`, `ar`, `hi`, `pl`, `tr`, `sv`, `vi`, `id`, `af-ZA`, `am-ET`, `ar-EG`, `ar-MA`, `fr-MA`, `fr-SN`, `ha-NG`, `ig-NG`, `mg-MG`, `rw-RW`, `so-SO`, `sw-KE`, `xh-ZA`, `yo-NG`, `zu-ZA`, `bn`, `fa`, `he`, `mr`, `ta`, `te`, `th`, `ur`, `ms`, `fil`, `bs`, `hr`, `sr`) మద్దతు ఇస్తాయి. నిర్ధారణ `--lang`, ఆపై `LC_ALL`, `LC_MESSAGES`, మరియు `LANG`లను తనిఖీ చేసి, చివరకు `en`కు తిరిగి వస్తుంది. Nagios స్థితి ఉపసర్గలు (`OK`, `WARNING`, `CRITICAL`, `UNKNOWN`), పనితీరు డేటా మరియు JSON కీలు అన్ని లోకేల్స్‌లో మారకుండా అలాగే ఉంటాయి.
 
 ## అభివృద్ధి
 

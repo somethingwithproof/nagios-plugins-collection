@@ -72,7 +72,7 @@ Usa [MIGRATION.md](../../../MIGRATION.md) para consultar notas históricas de mi
 
 ## Localización
 
-La ayuda compartida de la CLI y los mensajes de diagnóstico admiten 45 configuraciones regionales (`en`, `de`, `es`, `fr`, `it`, `pt-BR`, `nl`, `ru`, `uk`, `ja`, `ko`, `zh-CN`, `zh-TW`, `ar`, `hi`, `pl`, `tr`, `sv`, `vi`, `id`, `af-ZA`, `am-ET`, `ar-EG`, `ar-MA`, `fr-MA`, `fr-SN`, `ha-NG`, `ig-NG`, `mg-MG`, `rw-RW`, `so-SO`, `sw-KE`, `xh-ZA`, `yo-NG`, `zu-ZA`, `bn`, `fa`, `he`, `mr`, `ta`, `te`, `th`, `ur`, `ms`, `fil`) mediante catálogos integrados cargados con la biblioteca estándar. La resolución comprueba `--lang`, luego `LC_ALL`, `LC_MESSAGES` y `LANG`, recurriendo a `en`. Los prefijos de estado de Nagios (`OK`, `WARNING`, `CRITICAL`, `UNKNOWN`), los datos de rendimiento y las claves JSON permanecen sin cambios en todas las configuraciones regionales.
+La ayuda compartida de la CLI y los mensajes de diagnóstico admiten 48 configuraciones regionales (`en`, `de`, `es`, `fr`, `it`, `pt-BR`, `nl`, `ru`, `uk`, `ja`, `ko`, `zh-CN`, `zh-TW`, `ar`, `hi`, `pl`, `tr`, `sv`, `vi`, `id`, `af-ZA`, `am-ET`, `ar-EG`, `ar-MA`, `fr-MA`, `fr-SN`, `ha-NG`, `ig-NG`, `mg-MG`, `rw-RW`, `so-SO`, `sw-KE`, `xh-ZA`, `yo-NG`, `zu-ZA`, `bn`, `fa`, `he`, `mr`, `ta`, `te`, `th`, `ur`, `ms`, `fil`, `bs`, `hr`, `sr`) mediante catálogos integrados cargados con la biblioteca estándar. La resolución comprueba `--lang`, luego `LC_ALL`, `LC_MESSAGES` y `LANG`, recurriendo a `en`. Los prefijos de estado de Nagios (`OK`, `WARNING`, `CRITICAL`, `UNKNOWN`), los datos de rendimiento y las claves JSON permanecen sin cambios en todas las configuraciones regionales.
 
 ## Desarrollo
 

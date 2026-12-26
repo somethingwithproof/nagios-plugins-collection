@@ -72,7 +72,7 @@ Geçmişe dönük geçiş notları için [MIGRATION.md](../../../MIGRATION.md) d
 
 ## Yerelleştirme
 
-Paylaşılan CLI yardımı ve tanılama mesajları, paketlenmiş stdlib yüklü katalogları kullanarak 45 yerel ayarı (`en`, `de`, `es`, `fr`, `it`, `pt-BR`, `nl`, `ru`, `uk`, `ja`, `ko`, `zh-CN`, `zh-TW`, `ar`, `hi`, `pl`, `tr`, `sv`, `vi`, `id`, `af-ZA`, `am-ET`, `ar-EG`, `ar-MA`, `fr-MA`, `fr-SN`, `ha-NG`, `ig-NG`, `mg-MG`, `rw-RW`, `so-SO`, `sw-KE`, `xh-ZA`, `yo-NG`, `zu-ZA`, `bn`, `fa`, `he`, `mr`, `ta`, `te`, `th`, `ur`, `ms`, `fil`) destekler. Çözümleme önce `--lang`, ardından `LC_ALL`, `LC_MESSAGES` ve `LANG` değişkenlerini denetler; hiçbiri yoksa `en` değerine geri döner. Nagios durum ön ekleri (`OK`, `WARNING`, `CRITICAL`, `UNKNOWN`), performans verileri ve JSON anahtarları tüm yerel ayarlarda değişmeden kalır.
+Paylaşılan CLI yardımı ve tanılama mesajları, paketlenmiş stdlib yüklü katalogları kullanarak 48 yerel ayarı (`en`, `de`, `es`, `fr`, `it`, `pt-BR`, `nl`, `ru`, `uk`, `ja`, `ko`, `zh-CN`, `zh-TW`, `ar`, `hi`, `pl`, `tr`, `sv`, `vi`, `id`, `af-ZA`, `am-ET`, `ar-EG`, `ar-MA`, `fr-MA`, `fr-SN`, `ha-NG`, `ig-NG`, `mg-MG`, `rw-RW`, `so-SO`, `sw-KE`, `xh-ZA`, `yo-NG`, `zu-ZA`, `bn`, `fa`, `he`, `mr`, `ta`, `te`, `th`, `ur`, `ms`, `fil`, `bs`, `hr`, `sr`) destekler. Çözümleme önce `--lang`, ardından `LC_ALL`, `LC_MESSAGES` ve `LANG` değişkenlerini denetler; hiçbiri yoksa `en` değerine geri döner. Nagios durum ön ekleri (`OK`, `WARNING`, `CRITICAL`, `UNKNOWN`), performans verileri ve JSON anahtarları tüm yerel ayarlarda değişmeden kalır.
 
 ## Geliştirme
 

@@ -72,7 +72,7 @@ Kubernetes বা Nomad-এ চেকগুলো চালাতে [charts/nag
 
 ## লোকালাইজেশন
 
-শেয়ার্ড CLI সাহায্য এবং ডায়াগনস্টিক বার্তাগুলো বান্ডিল করা stdlib-লোডেড ক্যাটালগ ব্যবহার করে ৪৫টি লোকেল (`en`, `de`, `es`, `fr`, `it`, `pt-BR`, `nl`, `ru`, `uk`, `ja`, `ko`, `zh-CN`, `zh-TW`, `ar`, `hi`, `pl`, `tr`, `sv`, `vi`, `id`, `af-ZA`, `am-ET`, `ar-EG`, `ar-MA`, `fr-MA`, `fr-SN`, `ha-NG`, `ig-NG`, `mg-MG`, `rw-RW`, `so-SO`, `sw-KE`, `xh-ZA`, `yo-NG`, `zu-ZA`, `bn`, `fa`, `he`, `mr`, `ta`, `te`, `th`, `ur`, `ms`, `fil`) সমর্থন করে। লোকেল নির্ধারণে প্রথমে `--lang`, তারপর `LC_ALL`, `LC_MESSAGES` এবং `LANG` পরীক্ষা করা হয়, এবং না পাওয়া গেলে `en`-এ ফিরে যায়। Nagios স্ট্যাটাস প্রিফিক্স (`OK`, `WARNING`, `CRITICAL`, `UNKNOWN`), পারফরম্যান্স ডেটা এবং JSON কীগুলো সব লোকেলেই অপরিবর্তিত থাকে।
+শেয়ার্ড CLI সাহায্য এবং ডায়াগনস্টিক বার্তাগুলো বান্ডিল করা stdlib-লোডেড ক্যাটালগ ব্যবহার করে ৪৮টি লোকেল (`en`, `de`, `es`, `fr`, `it`, `pt-BR`, `nl`, `ru`, `uk`, `ja`, `ko`, `zh-CN`, `zh-TW`, `ar`, `hi`, `pl`, `tr`, `sv`, `vi`, `id`, `af-ZA`, `am-ET`, `ar-EG`, `ar-MA`, `fr-MA`, `fr-SN`, `ha-NG`, `ig-NG`, `mg-MG`, `rw-RW`, `so-SO`, `sw-KE`, `xh-ZA`, `yo-NG`, `zu-ZA`, `bn`, `fa`, `he`, `mr`, `ta`, `te`, `th`, `ur`, `ms`, `fil`, `bs`, `hr`, `sr`) সমর্থন করে। লোকেল নির্ধারণে প্রথমে `--lang`, তারপর `LC_ALL`, `LC_MESSAGES` এবং `LANG` পরীক্ষা করা হয়, এবং না পাওয়া গেলে `en`-এ ফিরে যায়। Nagios স্ট্যাটাস প্রিফিক্স (`OK`, `WARNING`, `CRITICAL`, `UNKNOWN`), পারফরম্যান্স ডেটা এবং JSON কীগুলো সব লোকেলেই অপরিবর্তিত থাকে।
 
 ## উন্নয়ন
 

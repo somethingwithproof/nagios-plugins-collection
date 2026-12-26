@@ -72,7 +72,7 @@ Ampiasao ny [MIGRATION.md](../../../MIGRATION.md) ho an'ny naoty fifindra-monina
 
 ## Fiteny sy faritra
 
-Ny fanampiana CLI iombonana sy ny hafatra fitiliana dia manohana fiteny sy faritra 45 (`en`, `de`, `es`, `fr`, `it`, `pt-BR`, `nl`, `ru`, `uk`, `ja`, `ko`, `zh-CN`, `zh-TW`, `ar`, `hi`, `pl`, `tr`, `sv`, `vi`, `id`, `af-ZA`, `am-ET`, `ar-EG`, `ar-MA`, `fr-MA`, `fr-SN`, `ha-NG`, `ig-NG`, `mg-MG`, `rw-RW`, `so-SO`, `sw-KE`, `xh-ZA`, `yo-NG`, `zu-ZA`, `bn`, `fa`, `he`, `mr`, `ta`, `te`, `th`, `ur`, `ms`, `fil`) amin'ny alalan'ny katalogy tafiditra ao anatiny izay alaina amin'ny stdlib. Ny famaritana ny fiteny dia manamarina ny `--lang`, avy eo `LC_ALL`, `LC_MESSAGES`, ary `LANG`, ary miverina amin'ny `en`. Ny tovona satan'ny Nagios (`OK`, `WARNING`, `CRITICAL`, `UNKNOWN`), ny angona momba ny fahombiazana, ary ny fanalahidy JSON dia tsy miova amin'ny fiteny rehetra.
+Ny fanampiana CLI iombonana sy ny hafatra fitiliana dia manohana fiteny sy faritra 48 (`en`, `de`, `es`, `fr`, `it`, `pt-BR`, `nl`, `ru`, `uk`, `ja`, `ko`, `zh-CN`, `zh-TW`, `ar`, `hi`, `pl`, `tr`, `sv`, `vi`, `id`, `af-ZA`, `am-ET`, `ar-EG`, `ar-MA`, `fr-MA`, `fr-SN`, `ha-NG`, `ig-NG`, `mg-MG`, `rw-RW`, `so-SO`, `sw-KE`, `xh-ZA`, `yo-NG`, `zu-ZA`, `bn`, `fa`, `he`, `mr`, `ta`, `te`, `th`, `ur`, `ms`, `fil`, `bs`, `hr`, `sr`) amin'ny alalan'ny katalogy tafiditra ao anatiny izay alaina amin'ny stdlib. Ny famaritana ny fiteny dia manamarina ny `--lang`, avy eo `LC_ALL`, `LC_MESSAGES`, ary `LANG`, ary miverina amin'ny `en`. Ny tovona satan'ny Nagios (`OK`, `WARNING`, `CRITICAL`, `UNKNOWN`), ny angona momba ny fahombiazana, ary ny fanalahidy JSON dia tsy miova amin'ny fiteny rehetra.
 
 ## Fampandrosoana
 
