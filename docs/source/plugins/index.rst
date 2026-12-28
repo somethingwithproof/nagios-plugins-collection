@@ -27,6 +27,7 @@ Installed monitoring commands
    check_postgres_replication_lag
    check_prometheus_query
    check_queue_depth
+   check_rabbitmq_queue
    check_redis_saturation
    check_ro_mounts
    check_tls_expiry
