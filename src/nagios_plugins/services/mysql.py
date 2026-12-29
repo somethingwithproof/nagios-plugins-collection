@@ -14,7 +14,7 @@ from nagios_plugins.redaction import register_secret
 
 _DSN_RE = re.compile(
     r"^(?:(?P<user>[^:@/]+)(?::(?P<password>[^@/]*))?@)?"
-    r"(?P<host>[^:/@]+)(?::(?P<port>\d+))?(?:/(?P<database>[^/]*))?$"
+    r"(?P<host>\[[^\]]+\]|[^:/@]+)(?::(?P<port>\d+))?(?:/(?P<database>[^/]*))?$"
 )
 
 
@@ -48,9 +48,10 @@ def _connect_kwargs(dsn: str) -> dict:
         raise RuntimeError(f"invalid MySQL DSN: {dsn!r}")
     parts = match.groupdict()
     user = parts["user"]
+    host = parts["host"].removeprefix("[").removesuffix("]")
     kwargs: dict = {
         "user": unquote(user) if user is not None else None,
-        "host": parts["host"],
+        "host": host,
     }
     if parts["password"] is not None:
         kwargs["password"] = unquote(parts["password"])

@@ -131,6 +131,13 @@ def test_connect_kwargs_rejects_unencoded_at_in_password() -> None:
         _connect_kwargs("monitor:p@ss@localhost")
 
 
+def test_connect_kwargs_supports_bracketed_ipv6_hosts() -> None:
+    kwargs = _connect_kwargs("monitor@[2001:db8::1]:3306")
+    assert kwargs["user"] == "monitor"
+    assert kwargs["host"] == "2001:db8::1"
+    assert kwargs["port"] == 3306
+
+
 def test_missing_thread_state_is_unknown() -> None:
     # A partial status row must not be assumed healthy.
     with patch(
