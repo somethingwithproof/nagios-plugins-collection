@@ -95,11 +95,14 @@ def _channel_name(status: dict) -> str | None:
 
 
 def _thread_state(status: dict, *names: str) -> str:
-    """Return the lower-cased state of a replication thread, Yes when not reported."""
+    """Return the lower-cased state of a replication thread, rejecting missing states."""
     for name in names:
         if name in status:
-            return str(status[name]).lower()
-    return "yes"
+            value = status[name]
+            if value is None or not str(value).strip():
+                raise RuntimeError(f"replication status has no {name} thread state")
+            return str(value).strip().lower()
+    raise RuntimeError(f"replication status has no {names[0]} thread state")
 
 
 def _lag_seconds(status: dict) -> float:
@@ -125,7 +128,7 @@ def _evaluate(statuses: list[dict], channel: str | None = None) -> ReplicationSt
         ReplicationError: A selected channel has a replication thread that is
             not running.
         RuntimeError: ``channel`` was requested but the replica has no such
-            channel.
+            channel, or a status row does not report a thread state.
     """
     if channel is not None:
         statuses = [status for status in statuses if _channel_name(status) == channel]

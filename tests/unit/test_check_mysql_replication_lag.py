@@ -107,6 +107,16 @@ def test_connection_error_returns_unknown(capsys: pytest.CaptureFixture[str]) ->
     assert capsys.readouterr().out.startswith("UNKNOWN - mysql connection error")
 
 
+def test_missing_thread_state_is_unknown() -> None:
+    # A partial status row must not be assumed healthy.
+    with patch(
+        _PLUGIN,
+        side_effect=RuntimeError("replication status has no Replica_IO_Running thread state"),
+    ):
+        code = CheckMySQLReplicationLag().run(["--dsn", "root@localhost"])
+    assert code == Status.UNKNOWN.value
+
+
 def test_mysql_tls_arguments_are_forwarded() -> None:
     # The TLS flags must reach the service, otherwise they would silently do nothing.
     with patch(_PLUGIN, return_value=ReplicationStatus(1.0, "ch1", 1)) as lag:
@@ -160,6 +170,21 @@ def test_evaluate_handles_unnamed_single_channel() -> None:
 
 def test_evaluate_idle_channel_is_caught_up() -> None:
     assert _evaluate([_channel("ch1", None)]).seconds == 0.0
+
+
+@pytest.mark.parametrize("missing", ["Replica_IO_Running", "Replica_SQL_Running"])
+def test_evaluate_rejects_missing_thread_state(missing: str) -> None:
+    status = {key: value for key, value in _channel("ch1", 1.0).items() if key != missing}
+    with pytest.raises(RuntimeError, match="thread state") as error:
+        _evaluate([status])
+    assert "not running" not in str(error.value)
+
+
+def test_evaluate_rejects_null_thread_state() -> None:
+    status = _channel("ch1", 1.0)
+    status["Replica_SQL_Running"] = None
+    with pytest.raises(RuntimeError, match="thread state"):
+        _evaluate([status])
 
 
 def test_evaluate_no_rows_is_not_a_replica() -> None:
