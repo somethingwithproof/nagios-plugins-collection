@@ -148,6 +148,16 @@ def test_missing_thread_state_is_unknown() -> None:
     assert code == Status.UNKNOWN.value
 
 
+def test_null_lag_is_unknown() -> None:
+    # A NULL lag is not evidence that the replica is caught up.
+    with patch(
+        _PLUGIN,
+        side_effect=RuntimeError("replication status has null Seconds_Behind_Source"),
+    ):
+        code = CheckMySQLReplicationLag().run(["--dsn", "root@localhost"])
+    assert code == Status.UNKNOWN.value
+
+
 def test_mysql_tls_arguments_are_forwarded() -> None:
     # The TLS flags must reach the service, otherwise they would silently do nothing.
     with patch(_PLUGIN, return_value=ReplicationStatus(1.0, "ch1", 1)) as lag:
@@ -199,8 +209,9 @@ def test_evaluate_handles_unnamed_single_channel() -> None:
     assert status == ReplicationStatus(seconds=4.0, channel=None, channels=1)
 
 
-def test_evaluate_idle_channel_is_caught_up() -> None:
-    assert _evaluate([_channel("ch1", None)]).seconds == 0.0
+def test_evaluate_rejects_null_lag() -> None:
+    with pytest.raises(RuntimeError, match="null Seconds_Behind_Source"):
+        _evaluate([_channel("ch1", None)])
 
 
 @pytest.mark.parametrize("missing", ["Replica_IO_Running", "Replica_SQL_Running"])

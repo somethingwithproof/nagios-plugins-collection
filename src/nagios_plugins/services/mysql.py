@@ -116,11 +116,13 @@ def _thread_state(status: dict, *names: str) -> str:
 
 
 def _lag_seconds(status: dict) -> float:
-    """Return Seconds_Behind_Source of a channel, counting an idle NULL as caught up."""
+    """Return Seconds_Behind_Source of a channel, rejecting a NULL measurement."""
     for name in ("Seconds_Behind_Source", "Seconds_Behind_Master"):
         if name in status:
             value = status[name]
-            return 0.0 if value is None else float(value)
+            if value is None:
+                raise RuntimeError("replication status has null Seconds_Behind_Source")
+            return float(value)
     raise RuntimeError("replication status has no Seconds_Behind column")
 
 
@@ -138,7 +140,8 @@ def _evaluate(statuses: list[dict], channel: str | None = None) -> ReplicationSt
         ReplicationError: A selected channel has a replication thread that is
             not running.
         RuntimeError: ``channel`` was requested but the replica has no such
-            channel, or a status row does not report a thread state.
+            channel, a status row does not report a thread state, or its lag
+            sample is NULL.
     """
     if channel is not None:
         statuses = [status for status in statuses if _channel_name(status) == channel]
@@ -197,7 +200,7 @@ def replication_lag_seconds(
         ReplicationError: The server is a replica but a channel's replication
             threads are not running.
         RuntimeError: Connection or configuration problems (pymysql missing,
-            invalid DSN, connection refused, unknown status columns).
+            invalid DSN, connection refused, unknown status columns, NULL lag).
     """
     register_secret(dsn)
     try:
