@@ -39,6 +39,7 @@ The following names are declared in [pyproject.toml](pyproject.toml) and have co
 | `check_dns_health` | [check_dns_health](src/nagios_plugins/plugins/check_dns_health.py) |
 | `check_k8s_node_status` | [check_k8s_node_status](src/nagios_plugins/plugins/check_k8s_node_status.py) |
 | `check_postgres_replication_lag` | [check_postgres_replication_lag](src/nagios_plugins/plugins/check_postgres_replication_lag.py) |
+| `check_mysql_replication_lag` | [check_mysql_replication_lag](src/nagios_plugins/plugins/check_mysql_replication_lag.py) |
 | `check_queue_depth` | [check_queue_depth](src/nagios_plugins/plugins/check_queue_depth.py) |
 | `check_oauth2_token` | [check_oauth2_token](src/nagios_plugins/plugins/check_oauth2_token.py) |
 | `check_redis_saturation` | [check_redis_saturation](src/nagios_plugins/plugins/check_redis_saturation.py) |
