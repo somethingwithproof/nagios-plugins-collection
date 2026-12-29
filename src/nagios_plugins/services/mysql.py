@@ -8,6 +8,7 @@ import re
 import ssl
 from dataclasses import dataclass
 from typing import Any
+from urllib.parse import unquote
 
 from nagios_plugins.redaction import register_secret
 
@@ -37,18 +38,26 @@ class ReplicationStatus:
 
 
 def _connect_kwargs(dsn: str) -> dict:
-    """Parse ``user[:password]@host[:port][/db]`` into pymysql connect kwargs."""
+    """Parse ``user[:password]@host[:port][/db]`` into pymysql connect kwargs.
+
+    Percent-encoded user, password and database components are decoded, so
+    characters such as ``@``, ``/`` and ``%`` can be used in credentials.
+    """
     match = _DSN_RE.match(dsn)
     if not match:
         raise RuntimeError(f"invalid MySQL DSN: {dsn!r}")
     parts = match.groupdict()
-    kwargs: dict = {"user": parts["user"], "host": parts["host"]}
+    user = parts["user"]
+    kwargs: dict = {
+        "user": unquote(user) if user is not None else None,
+        "host": parts["host"],
+    }
     if parts["password"] is not None:
-        kwargs["password"] = parts["password"]
+        kwargs["password"] = unquote(parts["password"])
     if parts["port"]:
         kwargs["port"] = int(parts["port"])
     if parts["database"]:
-        kwargs["database"] = parts["database"]
+        kwargs["database"] = unquote(parts["database"])
     return kwargs
 
 

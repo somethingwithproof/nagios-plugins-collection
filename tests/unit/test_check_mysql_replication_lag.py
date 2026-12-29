@@ -13,6 +13,7 @@ from nagios_plugins.plugins.check_mysql_replication_lag import CheckMySQLReplica
 from nagios_plugins.services.mysql import (
     ReplicationError,
     ReplicationStatus,
+    _connect_kwargs,
     _evaluate,
     _status_rows,
     _tls_context,
@@ -105,6 +106,29 @@ def test_connection_error_returns_unknown(capsys: pytest.CaptureFixture[str]) ->
         code = CheckMySQLReplicationLag().run(["--dsn", "root@localhost"])
     assert code == Status.UNKNOWN.value
     assert capsys.readouterr().out.startswith("UNKNOWN - mysql connection error")
+
+
+@pytest.mark.parametrize(
+    ("dsn", "user", "password", "database"),
+    [
+        ("root@localhost", "root", None, None),
+        ("monitor:p%40ss%2Fword@db.example.com:3307/checks", "monitor", "p@ss/word", "checks"),
+        ("us%65r:100%25@localhost/my%20db", "user", "100%", "my db"),
+        ("root:p+ss@localhost", "root", "p+ss", None),
+    ],
+)
+def test_connect_kwargs_decodes_dsn_components(
+    dsn: str, user: str, password: str | None, database: str | None
+) -> None:
+    kwargs = _connect_kwargs(dsn)
+    assert kwargs["user"] == user
+    assert kwargs.get("password") == password
+    assert kwargs.get("database") == database
+
+
+def test_connect_kwargs_rejects_unencoded_at_in_password() -> None:
+    with pytest.raises(RuntimeError, match="invalid MySQL DSN"):
+        _connect_kwargs("monitor:p@ss@localhost")
 
 
 def test_missing_thread_state_is_unknown() -> None:

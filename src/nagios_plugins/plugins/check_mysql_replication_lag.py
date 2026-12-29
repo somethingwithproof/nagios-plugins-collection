@@ -21,7 +21,7 @@ class CheckMySQLReplicationLag(NagiosPlugin):
         self.parser.add_secret_argument(
             "--dsn",
             env="CHECK_MYSQL_DSN",
-            help="MySQL DSN (user[:pass]@host[:port][/db])",
+            help="MySQL DSN (user[:pass]@host[:port][/db]); percent-encode @, / or %% in credentials",
             required=True,
         )
         self.parser.add_argument(
