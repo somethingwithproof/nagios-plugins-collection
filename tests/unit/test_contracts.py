@@ -355,6 +355,10 @@ SPECS: dict[str, Spec] = {
             }
         ),
     ),
+    "check_rabbitmq_queue": Spec(
+        ["--url", "https://rabbit.example:15672", "--queue", "jobs", *CREDENTIALS],
+        _http(_json({"messages_ready": 0, "messages_unacknowledged": 0, "consumers": 2})),
+    ),
     "check_backup_freshness": Spec(
         ["--bucket", "backups"],
         _aws(
